@@ -1,0 +1,23 @@
+# No se suben a Vercel. Las rutas con / al inicio son desde esta carpeta.
+/port
+/port-web
+.DS_Store
+*.HEIC
+*.heic
+*.ARW
+
+# Imágenes que ninguna página usa. Si volvés a usar alguna, borrá su línea.
+/img/01.jpg
+/img/02.jpg
+/img/03.jpg
+/img/04.jpg
+/img/05.jpg
+/img/06.jpg
+/img/07.jpg
+/img/08.jpg
+/img/09.jpg
+/img/10.jpg
+/img/11.jpg
+/img/12.jpg
+/img/fran-07.jpg
+/img/retrato.jpg
