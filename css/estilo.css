@@ -76,6 +76,10 @@ button { cursor: pointer; }
 @media (hover: hover) { .instagram:hover { opacity: .55; } }
 /* celular: ícono al 75% (144 → 108px) */
 @media (max-width: 760px) { .instagram svg { width: 108px; height: 108px; margin-bottom: -7.5px; } }
+/* index: espera la tipografía y aparece en 200 ms */
+.espera .instagram { opacity: 0; }
+.cargada .instagram { animation: aparecer .2s ease-out; }
+@keyframes aparecer { from { opacity: 0; } }
 
 .nav {
   position: sticky; top: 0; z-index: 5; background: var(--fondo);
