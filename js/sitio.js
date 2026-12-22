@@ -7,7 +7,7 @@ const anioActual = new Date().getFullYear();
 
 /* ---------- piezas ---------- */
 const NAV = [
-  ["inicio", "index.html", "Inicio"],
+  ["inicio", "inicio.html", "Inicio"],
   ["info", "info.html", "Info"],
   ["proyectos", "proyectos.html", "Proyectos"],
   ["contacto", "contacto.html", "Contacto"],
@@ -17,7 +17,7 @@ const redes = (campo) =>
 
 const portadaNombre = () => `
   <header class="tapa">
-    <a class="nombre" href="index.html">${esc(SITIO.nombre)}</a>
+    <a class="nombre" href="inicio.html">${esc(SITIO.nombre)}</a>
     <p class="ubicacion">${esc(SITIO.ubicacion)}</p>
   </header>`;
 

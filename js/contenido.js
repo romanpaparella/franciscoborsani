@@ -6,7 +6,7 @@ const SITIO = {
   email: "hola@ejemplo.com",
   telefono: "+00 000 000 000",
   redes: [
-    { corto: "IG", nombre: "Instagram", url: "#" },
+    { corto: "IG", nombre: "Instagram", url: "https://www.instagram.com/franciscoborsani/" },
     { corto: "BE", nombre: "Behance", url: "#" },
     { corto: "LI", nombre: "LinkedIn", url: "#" },
   ],
