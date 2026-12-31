@@ -1,4 +1,4 @@
-/* Arma las cuatro páginas: index.html, bio.html, trabajo.html ("#2024" al final elige el año) y contacto.html.
+/* Arma las cuatro páginas: inicio.html, bio.html, trabajo.html ("#2024" al final elige el año) y contacto.html.
    Todas cargan este mismo archivo; al pasar de una a otra se cambia la dirección sin recargar, para que
    el nombre y la foto se puedan mover.
    Los textos fijos están en contenido.js; las fotos y la bio salen de la planilla: datos/ se actualiza
@@ -50,7 +50,7 @@ const REDES = SITIO.redes.filter((r) => r.url !== "#");
 const redes = (campo) => REDES
   .map((r) => `<a class="enlace" href="${esc(r.url)}" aria-label="${esc(r.nombre)}">${esc(r[campo])}</a>`).join("");
 const SECCIONES = { inicio: "Home", bio: "Bio", trabajo: "Trabajo", contacto: "Contacto" };
-const enlaceA = (s) => (s === "inicio" ? "./" : s + ".html");
+const enlaceA = (s) => s + ".html";
 const dato = (nombre, valor) => `<div><dt>${nombre}</dt><dd>${valor}</dd></div>`;
 const sinFotos = fotos ? "" : '<p class="aviso">No se pudieron cargar las fotos. Probá recargar la página.</p>';
 
@@ -58,9 +58,8 @@ const sinFotos = fotos ? "" : '<p class="aviso">No se pudieron cargar las fotos.
 main.insertAdjacentHTML("beforebegin", `
   <header class="cabeza">
     <div class="tapa"><div>
-      <a class="nombre" href="./">${esc(SITIO.nombre)}</a>
+      <a class="nombre" href="inicio.html">${esc(SITIO.nombre)}</a>
       <div class="datos"><p>${esc(SITIO.ubicacion)}</p></div>
-      <img class="retrato" src="${esc(SITIO.retrato)}" width="400" height="400" alt="Retrato de ${esc(SITIO.nombreCompleto)}">
     </div></div>
     <div class="menu">
       <nav aria-label="Principal">${Object.entries(SECCIONES).map(([s, t]) => `<a class="enlace" href="${enlaceA(s)}">${t}</a>`).join("")}</nav>
@@ -70,12 +69,17 @@ main.insertAdjacentHTML("beforebegin", `
 main.innerHTML = `
   <div class="pagina inicio" data-seccion="inicio" hidden>
     <section class="intro">
-      <h1 class="aparece">${esc(TEXTOS?.biografia[0] ?? SITIO.nombre)}</h1>
-      ${TEXTOS?.biografia[1] ? `<p class="aparece">${esc(TEXTOS.biografia[1])}</p>` : ""}
+      <div class="presentacion">
+        <img class="retrato" src="${esc(SITIO.retrato)}" width="400" height="400" alt="Retrato de ${esc(SITIO.nombreCompleto)}">
+        <div>
+          <h1 class="aparece">${esc(TEXTOS?.biografia[0] ?? SITIO.nombre)}</h1>
+          ${TEXTOS?.biografia[1] ? `<p class="aparece">${esc(TEXTOS.biografia[1])}</p>` : ""}
+        </div>
+      </div>
       <h2 class="aparece">Obras destacadas</h2>
     </section>
     ${sinFotos}
-    <div class="grilla">${DESTACADAS.map((o) => tarjeta(o, "./")).join("")}</div>
+    <div class="grilla">${DESTACADAS.map((o) => tarjeta(o, "inicio.html")).join("")}</div>
     <p class="seguir"><a class="enlace fijo" href="trabajo.html">Ver todo el trabajo</a></p>
   </div>
   <div class="pagina interna" data-seccion="trabajo" hidden>
@@ -111,7 +115,9 @@ main.insertAdjacentHTML("afterend", `
     <p class="pie-legal">© ${new Date().getFullYear()} ${esc(SITIO.nombreCompleto)}</p>
   </footer>`);
 
-/* ---------- encabezado: desplegado solo arriba de todo en Home ---------- */
+/* ---------- encabezado ----------
+   En Home está desplegado arriba de todo y se pliega al bajar. En las demás páginas se entra ya plegado,
+   con el nombre justo encima: al scrollear hacia arriba baja junto con la página. */
 const cabeza = document.querySelector(".cabeza");
 const anioPedido = () => ANIOS.find((a) => "#" + encodeURIComponent(a) === location.hash);
 const seccionDe = (ruta) => {
@@ -119,15 +125,38 @@ const seccionDe = (ruta) => {
   return s in SECCIONES ? s : "inicio";
 };
 const seccionPedida = () => seccionDe(location.pathname);
+const tapa = cabeza.querySelector(".tapa");
+let alto = 0;
+const medir = () => {
+  alto = tapa.offsetHeight;
+  document.documentElement.style.setProperty("--alto", alto + "px");
+};
+medir();
+// Donde empieza cada página.
+const comienzo = (s) => (s === "inicio" ? 0 : alto);
 const plegar = () => {
-  if (seccionPedida() !== "inicio" || scrollY > 8) cabeza.classList.add("plegada");
+  const interna = seccionPedida() !== "inicio";
+  const siguiendo = interna && scrollY < alto - 1;
+  cabeza.style.transition = siguiendo ? "none" : "";
+  cabeza.style.transform = siguiendo ? `translateY(${-Math.max(0, scrollY)}px)` : "";
+  if (interna || scrollY > 8) cabeza.classList.add("plegada");
   else if (scrollY <= 0) cabeza.classList.remove("plegada");
 };
 addEventListener("scroll", plegar, { passive: true });
-const tapa = cabeza.querySelector(".tapa");
-new ResizeObserver(() => document.documentElement.style.setProperty("--alto", tapa.offsetHeight + "px")).observe(tapa);
+new ResizeObserver(() => {
+  const previo = alto;
+  medir();
+  if (previo === alto) return;
+  // Si cambia el ancho de la ventana, el nombre plegado sigue plegado.
+  if (seccionPedida() !== "inicio" && scrollY >= previo - 1) scrollBy({ top: alto - previo, behavior: "instant" });
+  plegar();
+}).observe(tapa);
 // Con el teclado se puede llegar al nombre estando plegado: ahí se despliega.
-tapa.addEventListener("focusin", () => tapa.querySelector(":focus-visible") && cabeza.classList.remove("plegada"));
+tapa.addEventListener("focusin", () => {
+  if (!tapa.querySelector(":focus-visible")) return;
+  cabeza.style.transition = cabeza.style.transform = "";
+  cabeza.classList.remove("plegada");
+});
 tapa.addEventListener("focusout", plegar);
 
 /* ---------- masonry: cada pieza va a la columna más corta ---------- */
@@ -203,7 +232,7 @@ document.addEventListener("click", (ev) => {
   if (!a || a.dataset.foto || ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.altKey) return;
   if (!Object.keys(SECCIONES).some((s) => a.getAttribute("href") === enlaceA(s))) return;
   ev.preventDefault();
-  if (a.href === location.href) return scrollTo({ top: 0, behavior: quieto ? "auto" : "smooth" });
+  if (a.href === location.href) return scrollTo({ top: comienzo(seccionPedida()), behavior: quieto ? "auto" : "smooth" });
   history.pushState(null, "", a.href);
   porClic = true;
   mostrarSeccion();
@@ -211,7 +240,7 @@ document.addEventListener("click", (ev) => {
 function mostrarSeccion() {
   const s = seccionPedida();
   const cambia = s !== seccionActual;
-  const altura = porClic ? 0 : alturas[s] ?? 0;
+  const altura = porClic ? comienzo(s) : alturas[s] ?? comienzo(s);
   if (s === "trabajo") filtrar(anioPedido() || ANIOS[0]);
   if (cambia || porClic) {
     seccionActual = s;
@@ -240,7 +269,7 @@ mostrarSeccion();
 if (OBRAS.length) {
   document.body.insertAdjacentHTML("beforeend", `
     <dialog class="visor" aria-label="Foto ampliada">
-      <div class="visor-barra"><span class="visor-cuenta" aria-live="polite"></span><button class="visor-cerrar" data-visor="cerrar" aria-label="Cerrar"><svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><path d="M2 2l16 16M18 2L2 18" stroke="currentColor" stroke-width="2"/></svg></button></div>
+      <div class="visor-barra"><span class="visor-cuenta" aria-live="polite"></span><button class="visor-cerrar" data-visor="cerrar" aria-label="Cerrar"><svg viewBox="0 0 20 20" width="28" height="28" aria-hidden="true"><path d="M2 2l16 16M18 2L2 18" stroke="currentColor" stroke-width="2"/></svg></button></div>
       <div class="visor-foto"><img alt=""></div>
       <div class="visor-barra"><span class="visor-flechas"><button data-visor="-1" aria-label="Foto anterior">←</button><button data-visor="1" aria-label="Foto siguiente">→</button></span></div>
     </dialog>`);
@@ -345,7 +374,8 @@ if (tira && !quieto) {
   const mover = () => {
     const r = tira.getBoundingClientRect();
     if (!r.height) return;
-    const avance = Math.min(1, Math.max(0, scrollY / (r.bottom + scrollY)));
+    const bajado = scrollY - alto;
+    const avance = Math.min(1, Math.max(0, bajado / (r.bottom + bajado)));
     tira.firstElementChild.style.transform = `translateX(${-avance * (tira.firstElementChild.scrollWidth - tira.clientWidth)}px)`;
   };
   addEventListener("scroll", mover, { passive: true });

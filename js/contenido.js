@@ -3,8 +3,8 @@
 const SITIO = {
   nombre: "Borsani",
   nombreCompleto: "Francisco Borsani", // en el pie
-  ubicacion: "Buenos Aires / Mendoza",
-  // Foto cuadrada de Fran, al lado del nombre. Para cambiarla, reemplazá img/retrato.jpg.
+  ubicacion: "Buenos Aires / Mendoza. Argentina",
+  // Foto cuadrada de Fran, al lado del texto de Home. Para cambiarla, reemplazá img/retrato.jpg.
   retrato: "img/retrato.jpg",
   redes: [
     { nombre: "Instagram", corto: "IG", usuario: "@franciscoborsani", url: "https://www.instagram.com/franciscoborsani/" },

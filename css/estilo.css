@@ -1,7 +1,8 @@
-/* Estilos de todo el sitio. */
+/* Estilos del sitio. La portada (index.html) usa portada.css. */
 @font-face { font-family: "Schibsted Grotesk"; src: url("../fonts/schibsted-grotesk-latin-wght-normal.woff2") format("woff2"); font-weight: 400 900; font-display: swap; }
-@font-face { font-family: "Barlow Condensed"; src: url("../fonts/barlow-condensed-latin-800-normal.woff2") format("woff2"); font-weight: 800; font-display: swap; }
-@font-face { font-family: "Roboto Condensed"; src: url("../fonts/roboto-condensed-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+/* block: el nombre, los títulos y el menú no se ven hasta que carga su tipografía (3 s como máximo) */
+@font-face { font-family: "Barlow Condensed"; src: url("../fonts/barlow-condensed-latin-400-normal.ttf") format("truetype"); font-weight: 400; font-display: block; }
+@font-face { font-family: "Barlow Condensed"; src: url("../fonts/barlow-condensed-latin-800-normal.woff2") format("woff2"); font-weight: 800; font-display: block; }
 
 :root {
   --tinta: #0f0f0f; --gris: #757575; --linea: #c4c4c4; --suave: #f2f2f2; --fondo: #fff;
@@ -29,39 +30,44 @@ main { flex: 1; min-width: 0; }
 .cabeza { position: fixed; inset: 0 0 auto; z-index: 5; padding: 0 var(--margen); background: var(--fondo); transition: transform .55s var(--curva); }
 .cabeza.plegada { transform: translateY(calc(-1 * var(--alto))); }
 .tapa { container-type: inline-size; padding: 12px 0; border-bottom: 1px solid var(--linea); }
-.tapa > div { display: grid; grid-template-columns: 1fr auto auto; column-gap: 16px; }
+.tapa > div { display: grid; grid-template-columns: 1fr auto; column-gap: 16px; }
 .nombre {
-  /* 18.2cqw: "Borsani" ocupa el 54% del ancho; la foto mide lo mismo que el alto de la letra */
-  font: 800 18.2cqw/.7 "Barlow Condensed", sans-serif; letter-spacing: -.02em; text-transform: uppercase; white-space: nowrap;
+  /* 22cqw: "Borsani" ocupa el 65% del ancho (33.4cqw sería el 100%) */
+  font: 800 22cqw/.7 "Barlow Condensed", sans-serif; letter-spacing: -.02em; text-transform: uppercase; white-space: nowrap;
   height: .7em; position: relative; top: -.045em; margin-left: -.036em; justify-self: start;
 }
 /* La caja invisible de la letra es más alta que el nombre y tapaba el menú: solo se puede tocar el alto visible. */
 .nombre { pointer-events: none; }
 .nombre::after { content: ""; position: absolute; inset: 0; pointer-events: auto; }
 .datos { display: flex; flex-direction: column; justify-content: flex-end; text-align: right; line-height: 1; }
-.retrato { width: 12.74cqw; aspect-ratio: 1; height: auto; object-fit: cover; }
 .menu { display: flex; justify-content: space-between; align-items: center; height: var(--menu); }
-.menu nav { display: flex; justify-content: space-between; width: 54.6%; } /* el ancho del nombre */
+.menu nav { display: flex; justify-content: space-between; width: 66%; } /* el ancho del nombre */
 .menu-redes { display: flex; gap: 10px; }
-.menu a { padding: 8px 0; background-origin: content-box; }
+.menu a { font: 400 18px/1.1 "Barlow Condensed", sans-serif; letter-spacing: 0; padding: 8px 0; background-origin: content-box; }
 
 /* páginas */
 .pagina { padding: 0 var(--margen); animation: entrar .6s var(--curva); }
 @keyframes entrar { from { opacity: 0; transform: translateY(32px); } }
 .inicio { padding-top: calc(var(--alto) + var(--menu)); }
-.interna { padding-top: 132px; }
+.interna { padding-top: calc(var(--alto) + 132px); }
+/* que siempre haya lugar para scrollear hasta el nombre, aunque la página sea corta */
+body:has(.interna:not([hidden])) { min-height: calc(100vh + var(--alto)); }
 /* el texto lleva el mismo aire arriba y abajo; el título queda más cerca de las fotos */
 .intro { padding: 64px 0 28px; }
 .intro h1, .intro p { font-size: 18px; font-weight: 500; line-height: 1.4; max-width: 34em; text-wrap: pretty; }
 .intro p { margin-top: .7em; }
-.intro h2 { margin-top: 72px; font-size: 32px; font-weight: 500; line-height: 1.1; }
+/* la foto va a la derecha, contra el borde; en celular, arriba del texto */
+.presentacion { display: flex; flex-direction: row-reverse; justify-content: space-between; align-items: center; gap: 32px; }
+.retrato { flex: none; width: 200px; aspect-ratio: 1; height: auto; object-fit: cover; }
+.intro h2 { margin-top: 72px; font-size: 32px; }
 .seguir { padding-top: 24px; }
 .filtros { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 32px; }
-.filtros button { padding: 8px 12px; background: var(--suave); font-size: 12px; font-weight: 600; line-height: 12px; letter-spacing: -.02em; text-transform: uppercase; transition: background .2s, color .2s; }
+.filtros button { padding: 8px 12px; background: var(--suave); font-size: 14px; font-weight: 600; line-height: 14px; letter-spacing: -.02em; text-transform: uppercase; transition: background .2s, color .2s; }
 .filtros button[aria-pressed="true"] { background: var(--tinta); color: #fff; }
 .aviso { padding: 16px 0; }
 
-.titular, .titulo { font-family: "Roboto Condensed", sans-serif; font-weight: 400; line-height: 1; letter-spacing: -.02em; text-transform: uppercase; }
+/* misma fuente que el nombre */
+.titular, .titulo, .intro h2 { font-family: "Barlow Condensed", sans-serif; font-weight: 800; line-height: 1; letter-spacing: -.01em; text-transform: uppercase; }
 .titular { font-size: clamp(56px, 5.6vw, 84px); margin-left: -.04em; }
 .titulo { font-size: clamp(38px, 3.8vw, 56px); }
 .linea { height: 1px; background: var(--linea); margin: 16px 0; }
@@ -99,7 +105,7 @@ main { flex: 1; min-width: 0; }
 @keyframes aparecer { from { opacity: 0; } }
 html:has(.visor[open]) { overflow: hidden; scrollbar-gutter: stable; }
 .visor-barra { display: flex; justify-content: space-between; align-items: center; padding: 0 var(--borde); font-size: 13px; }
-.visor-cerrar { display: grid; place-items: center; width: 44px; height: 44px; margin-right: -12px; } /* la X queda alineada al borde */
+.visor-cerrar { display: grid; place-items: center; width: 52px; height: 52px; margin-right: -12px; } /* la X queda alineada al borde */
 .visor-cuenta { color: var(--gris); font-variant-numeric: tabular-nums; }
 .visor-foto { display: grid; place-items: center; padding: 0 var(--borde); }
 .visor-foto img { aspect-ratio: var(--ancho) / var(--alto-foto); height: auto; background: var(--suave); width: min(var(--ancho) * 1px, 100%, (100dvh - 104px) * var(--ancho) / var(--alto-foto)); }
@@ -126,12 +132,13 @@ html:has(.visor[open]) { overflow: hidden; scrollbar-gutter: stable; }
   .intro h2 { margin-top: 48px; font-size: 24px; }
   .menu nav { width: 100%; }
   .menu-redes { display: none; }
-  .tapa > div { grid-template-columns: 1fr auto; row-gap: 10px; }
-  .nombre { font-size: 26cqw; }
-  .retrato { width: 18.2cqw; grid-area: 1 / 2; }
-  .datos { grid-area: 2 / 1 / auto / span 2; flex-direction: row-reverse; font-size: 14px; }
+  .tapa > div { grid-template-columns: 1fr; row-gap: 10px; }
+  .nombre { font-size: 33.4cqw; }
+  .presentacion { flex-direction: column; align-items: flex-start; gap: 20px; }
+  .retrato { width: 140px; }
+  .datos { flex-direction: row-reverse; font-size: 14px; }
   .menu a { padding: 13px 0; }
-  .interna { padding-top: 104px; }
+  .interna { padding-top: calc(var(--alto) + 104px); }
   .texto { columns: 1; }
 }
 @media (prefers-reduced-motion: reduce) {

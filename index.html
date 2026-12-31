@@ -3,15 +3,40 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex, nofollow, noarchive, noimageindex">
 <title>Borsani</title>
-<link rel="preload" href="datos/obras.json" as="fetch" crossorigin>
-<link rel="stylesheet" href="css/estilo.css">
+<meta name="robots" content="noindex, nofollow, noarchive, noimageindex">
+<script>document.documentElement.classList.add("espera")</script>
+<link rel="stylesheet" href="css/portada.css">
 </head>
-<body>
-<main></main>
-<noscript>Este sitio necesita JavaScript para mostrarse.</noscript>
-<script src="js/contenido.js"></script>
-<script type="module" src="js/sitio.js"></script>
+<body class="solo-nombre">
+<main>
+  <!-- toda la pantalla es el enlace a Instagram -->
+  <a class="todo" href="https://www.instagram.com/franciscoborsani/" target="_blank" rel="noopener" aria-label="Borsani: franciscoborsani en Instagram (se abre en una pestaña nueva)">
+    <div class="tapa">
+      <h1 class="nombre">Borsani</h1>
+      <!-- para ocultar el perfil, agregá la palabra hidden después de class="instagram" -->
+      <div class="instagram">
+        <svg viewBox="2.1 2.1 19.8 19.8" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <rect x="3" y="3" width="18" height="18" rx="5"/>
+          <circle cx="12" cy="12" r="4.2"/>
+          <circle cx="17.2" cy="6.8" r="1.2" fill="currentColor" stroke="none"/>
+        </svg>
+        <span>franciscoborsani</span>
+      </div>
+    </div>
+  </a>
+</main>
+<script>
+/* muestra el nombre cuando cargó la tipografía; a los 3 s, aunque no haya cargado */
+(function () {
+  var mostrar = function () { document.documentElement.classList.replace("espera", "cargada"); };
+  setTimeout(mostrar, 3000);
+  if (document.fonts) Promise.all([
+    document.fonts.load('800 1em "Barlow Condensed"', "BORSANI"),
+    document.fonts.load('500 1em "Barlow Condensed"', "franciscoborsani")
+  ]).then(mostrar, mostrar);
+  else mostrar();
+})();
+</script>
 </body>
 </html>
