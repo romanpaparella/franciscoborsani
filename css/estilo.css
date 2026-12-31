@@ -111,19 +111,12 @@ button { cursor: pointer; }
 .linea { height: 1px; background: var(--linea); margin: 18px 0; }
 
 /* masonry */
-.grilla { --cols: 3; --sep: 8px; --aire: 18px; position: relative; margin: 0 var(--margen); }
-.grilla-4 { --cols: 4; }
-.grilla-2 { --cols: 2; --aire: 8px; margin: 0; }
-.grilla-2:has(> .pieza:only-child) { --cols: 1; }
+.grilla { --cols: 3; --sep: 8px; --aire: 8px; position: relative; margin: 0 var(--margen); }
 .pieza { position: absolute; top: 0; left: 0; display: block; }
 .armada .pieza { transition: transform .6s var(--curva); }
 .marco { display: block; position: relative; overflow: hidden; background: var(--suave); min-height: 60px; }
 .marco img { width: 100%; height: auto; opacity: 0; transform: scale(1.06); transition: opacity .8s, transform 1.2s var(--curva), filter .4s; }
 .cargada.visible .marco img { opacity: 1; transform: none; }
-.epigrafe { display: block; padding-top: 8px; font-size: 13px; line-height: 1.2; }
-.epigrafe b { font-weight: 600; text-transform: uppercase; margin-right: 3px; }
-.epigrafe i { font-style: normal; color: var(--gris); }
-.epigrafe em { display: none; }
 
 /* esquinas de visor al pasar el mouse */
 a.pieza .marco::after {
@@ -144,22 +137,33 @@ a.pieza:focus-visible .marco::after { inset: 6px; opacity: 1; }
   a.pieza:hover img { filter: brightness(.78); }
 }
 
-/* vista de lista */
-.lista .pieza {
-  position: static; width: auto !important; transform: none !important; transition: none;
-  display: grid; grid-template-columns: 72px 1fr; gap: 16px; align-items: center;
-  padding: 8px 0; border-bottom: 1px solid var(--linea);
+.aviso { margin: 0 var(--margen); }
+
+/* lightbox: --ancho y --alto son las medidas de la foto grande, y nunca se agranda más que eso */
+.visor {
+  width: 100%; height: 100%; max-width: none; max-height: none; border: 0;
+  background: var(--fondo); color: var(--tinta); overscroll-behavior: contain;
 }
-.lista .marco img { aspect-ratio: 4/3; object-fit: cover; }
-.lista .marco { min-height: 0; }
-.lista a.pieza .marco::after { display: none; }
-.lista .epigrafe { display: grid; grid-template-columns: 2fr 1fr auto; gap: 16px; padding: 0; font-size: 15px; }
-.lista .epigrafe em { display: block; font-style: normal; }
+.visor[open] { display: grid; grid-template-rows: 52px minmax(0, 1fr) 52px; animation: aparecer .25s ease-out; }
+.visor::backdrop { background: var(--fondo); }
+html:has(.visor[open]) { overflow: hidden; scrollbar-gutter: stable; }
+.visor-barra { display: flex; justify-content: space-between; align-items: center; padding: 0 var(--borde); font-size: 13px; }
+.visor-barra .enlace { padding: 12px 0; }
+.visor-cuenta { color: var(--gris); font-variant-numeric: tabular-nums; }
+.visor-foto { display: grid; place-items: center; padding: 0 var(--borde); }
+.visor-foto img {
+  aspect-ratio: var(--ancho) / var(--alto); height: auto; background: var(--suave);
+  width: min(var(--ancho) * 1px, 100%, (100vh - 104px) * var(--ancho) / var(--alto));
+  width: min(var(--ancho) * 1px, 100%, (100dvh - 104px) * var(--ancho) / var(--alto));
+}
+.visor-flechas { display: flex; margin: 0 -12px 0 auto; }
+.visor-flechas button { width: 44px; height: 44px; font-size: 20px; line-height: 1; }
 
 /* secciones */
 .seccion { padding: clamp(80px, 9vw, 140px) var(--margen) 0; }
 .dos { display: grid; grid-template-columns: 1fr 1fr; gap: 32px 16px; }
 .dos > p { max-width: 33em; text-wrap: pretty; }
+.biografia { display: grid; gap: 1.2em; max-width: 38em; font-size: 19px; line-height: 1.45; text-wrap: pretty; }
 .tres { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px 16px; }
 .tres dd { font-size: 19px; font-weight: 500; margin-bottom: 6px; }
 .tres div { display: flex; flex-direction: column; }
@@ -174,9 +178,10 @@ a.pieza:focus-visible .marco::after { inset: 6px; opacity: 1; }
 .tira img { width: clamp(220px, 27vw, 480px); }
 .tira img:nth-child(odd) { width: clamp(170px, 20vw, 360px); }
 
-/* proyectos */
+/* encabezado y categorías */
 .encabezado { padding: clamp(72px, 8vw, 120px) var(--margen) 0; }
 .controles { display: flex; justify-content: space-between; align-items: center; gap: 16px; margin-top: 32px; }
+.controles-inicio { margin: 24px var(--margen) 16px; }
 .filtros { display: flex; flex-wrap: wrap; gap: 6px; }
 .controles button { font-size: 12px; font-weight: 600; text-transform: uppercase; }
 .filtros button {
@@ -186,19 +191,7 @@ a.pieza:focus-visible .marco::after { inset: 6px; opacity: 1; }
 }
 .filtros button[aria-pressed="true"] { background: var(--tinta); border-color: var(--tinta); color: #fff; }
 @media (hover: hover) { .filtros button:hover { border-color: var(--tinta); } }
-.vistas { white-space: nowrap; font-size: 12px; }
-.vistas button { padding: 7px 0; color: var(--gris); }
-.vistas button[aria-pressed="true"] { color: var(--tinta); }
-
-.ficha { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 20px 48px; }
-.ficha dl { display: flex; gap: 36px; font-size: 14px; }
 dt { color: var(--gris); }
-.detalle { display: grid; grid-template-columns: 2fr 1fr; gap: 40px; margin: 0 var(--margen); align-items: start; }
-.detalle aside { position: sticky; top: 52px; }
-.detalle aside h2 { font-size: 13px; font-weight: 600; text-transform: uppercase; margin-top: 40px; }
-.detalle aside dl { font-size: 14px; }
-.detalle aside dl div { padding: 8px 0; border-bottom: 1px solid var(--linea); }
-.siguiente { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; margin: 96px var(--margen) 0; padding-top: 18px; border-top: 1px solid var(--linea); }
 
 /* contacto */
 .contacto { margin: 0 var(--margen); }
@@ -222,21 +215,14 @@ form .enlace { font-size: 15px; padding: 6px 0; }
 .linea.aparece { opacity: 1; transform: scaleX(0); transform-origin: 0; transition: transform 1.2s var(--curva); }
 .linea.aparece.visible { transform: none; }
 
-@media (max-width: 1000px) {
-  .grilla-4 { --cols: 3; }
-  .detalle { grid-template-columns: 1fr; }
-  .detalle aside { position: static; order: -1; }
-}
 @media (max-width: 760px) {
   :root { --borde: 14px; }
-  .grilla, .grilla-4 { --cols: 2; }
+  .grilla { --cols: 2; }
   .nav { height: 44px; }
   .nav-links { width: auto; gap: 16px; }
   .nav-links a, .nav-redes a { padding: 12px 0; }
   .intro { flex-direction: column; align-items: flex-start; }
   .dos { grid-template-columns: 1fr; }
-  .epigrafe i { display: block; }
-  .lista .epigrafe i { display: inline; }
   .filas li { grid-template-columns: 1fr auto; }
   .filas li span:nth-child(2) { grid-row: 2; }
 }

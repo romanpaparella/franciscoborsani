@@ -1,4 +1,5 @@
-/* Arma las páginas a partir de contenido.js. */
+/* Arma las páginas a partir de contenido.js (textos) y datos/obras.json (fotos).
+   obras.json sale de la planilla: se actualiza con no-subir/sincronizar.py. */
 const pagina = document.body.dataset.pagina;
 const main = document.querySelector("main");
 const esc = (t) => String(t ?? "").replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
@@ -8,8 +9,7 @@ const anioActual = new Date().getFullYear();
 /* ---------- piezas ---------- */
 const NAV = [
   ["inicio", "inicio.html", "Inicio"],
-  ["info", "info.html", "Info"],
-  ["proyectos", "proyectos.html", "Proyectos"],
+  ["info", "info.html", "Biografía"],
   ["contacto", "contacto.html", "Contacto"],
 ];
 const redes = (campo) =>
@@ -24,8 +24,7 @@ const portadaNombre = () => `
 const nav = () => `
   <nav class="nav" aria-label="Principal">
     <div class="nav-links">${NAV.map(([id, url, t]) => {
-      const actual = id === pagina || (id === "proyectos" && pagina === "proyecto");
-      return `<a class="enlace" href="${url}"${actual ? ' aria-current="page"' : ""}>${t}</a>`;
+      return `<a class="enlace" href="${url}"${id === pagina ? ' aria-current="page"' : ""}>${t}</a>`;
     }).join("")}</div>
     <div class="nav-redes">${redes("corto")}</div>
   </nav>`;
@@ -45,10 +44,10 @@ const pie = () => `
     <p class="pie-legal">© ${anioActual} ${esc(SITIO.nombre)}</p>
   </footer>`;
 
-const intro = (texto, nota) => `
+const intro = (texto, nota = "") => `
   <section class="intro">
     <h1 class="intro-texto aparece">${esc(texto)}</h1>
-    <p class="aparece">${nota}</p>
+    ${nota ? `<p class="aparece">${nota}</p>` : ""}
   </section>`;
 
 const seccion = (titulo, cuerpo) => `
@@ -58,76 +57,39 @@ const seccion = (titulo, cuerpo) => `
     ${cuerpo}
   </section>`;
 
-const tarjeta = (p) => `
-  <a class="pieza" href="proyecto.html?p=${encodeURIComponent(p.id)}" data-categoria="${esc(p.categoria)}">
-    <span class="marco"><img src="${esc(p.portada)}" alt="" decoding="async"></span>
-    <span class="epigrafe"><b>${esc(p.titulo)}</b> <i>${esc(p.categoria)}</i>${p.anio !== p.categoria ? `<em>${esc(p.anio)}</em>` : ""}</span>
+const textoFoto = (o) => `Obra de ${SITIO.nombre}${o.anio ? `, ${o.anio}` : ""}`;
+const tarjeta = (o) => `
+  <a class="pieza" href="?foto=${esc(o.id)}" data-foto="${esc(o.id)}">
+    <span class="marco"><img src="${esc(o.grilla.src)}" width="${o.grilla.ancho}" height="${o.grilla.alto}" alt="${esc(textoFoto(o))}" loading="lazy" decoding="async"></span>
   </a>`;
+
+/* Categorías: las destacadas (la "x" de Home en la planilla) y los años, del más nuevo al más viejo. */
+const DESTACADAS = "destacadas";
+const anios = () => [...new Set(OBRAS.map((o) => o.anio).filter(Boolean))].sort((a, b) => b.localeCompare(a, "es", { numeric: true }));
+const esDe = (o, categoria) => (categoria === DESTACADAS ? o.home : o.anio === categoria);
+const categorias = (lista) => `
+  <div class="filtros" role="group" aria-label="Categorías">${lista.map((c) => `
+    <button data-filtro="${esc(c)}" aria-pressed="false">${c === DESTACADAS ? "Destacadas" : esc(c)}</button>`).join("")}
+  </div>`;
 
 /* ---------- páginas ---------- */
 const paginas = {
   inicio: () => `
-    ${intro(SITIO.inicio.intro, `${esc(SITIO.inicio.nota)} <span class="gris">© ${anioActual}</span>`)}
-    <div class="grilla">${PROYECTOS.filter((p) => p.destacado).map(tarjeta).join("")}</div>`,
+    ${intro(SITIO.inicio.intro)}
+    <div class="controles controles-inicio">${categorias([DESTACADAS, ...anios()])}</div>
+    <div class="grilla">${OBRAS.map(tarjeta).join("")}</div>`,
 
   info: () => `
     ${intro(SITIO.info.intro, `<span class="gris">${esc(SITIO.info.nota)}</span>`)}
     <div class="tira"><div>${SITIO.info.imagenes.map((s) => `<img src="${esc(s)}" alt="">`).join("")}</div></div>
+    ${seccion("Biografía.", `<div class="biografia">${SITIO.info.biografia.map((t) => `
+      <p class="aparece">${esc(t)}</p>`).join("")}</div>`)}
     ${seccion("Experiencia.", `<div class="dos">
       <p class="aparece">${esc(SITIO.info.experiencia)}</p>
       <dl class="tres">${SITIO.info.numeros.map((n) => `
         <div class="aparece"><dd>${esc(n.valor)}</dd><dt>${esc(n.texto)}</dt></div>`).join("")}</dl></div>`)}
     ${seccion("Logros.", `<ul class="filas">${SITIO.info.logros.map((l) => `
       <li class="aparece"><b>${esc(l.titulo)}</b><span>${esc(l.detalle)}</span><span>${esc(l.anio)}</span></li>`).join("")}</ul>`)}`,
-
-  proyectos: () => {
-    const cats = [...new Set(PROYECTOS.map((p) => p.categoria))].sort((a, b) => b.localeCompare(a, "es", { numeric: true }));
-    return `
-    <section class="encabezado">
-      <h1 class="titular aparece">Proyectos.</h1>
-      <div class="controles">
-        <div class="filtros" role="group" aria-label="Filtrar por año">${cats.map((c) => `
-          <button data-filtro="${esc(c)}" aria-pressed="false">${esc(c)}</button>`).join("")}
-        </div>
-        <div class="vistas" role="group" aria-label="Vista">
-          <button data-vista="grilla" aria-pressed="true">Grilla</button> / <button data-vista="lista" aria-pressed="false">Lista</button>
-        </div>
-      </div>
-      <div class="linea aparece"></div>
-    </section>
-    <div class="grilla grilla-4">${PROYECTOS.map(tarjeta).join("")}</div>`;
-  },
-
-  proyecto: () => {
-    const id = new URLSearchParams(location.search).get("p");
-    const i = PROYECTOS.findIndex((p) => p.id === id);
-    if (i < 0) return `
-      <section class="encabezado"><h1 class="titular">No encontrado.</h1>
-      <p><a class="enlace" href="proyectos.html">Ver todos los proyectos</a></p></section>`;
-    const p = PROYECTOS[i];
-    const sig = PROYECTOS[(i + 1) % PROYECTOS.length];
-    document.title = `${p.titulo} | ${SITIO.nombre}`;
-    return `
-    <section class="encabezado">
-      <div class="ficha">
-        <h1 class="titular aparece">${esc(p.titulo)}</h1>
-        <dl class="aparece">${[["Categoría", p.categoria], ["Técnica", p.tecnica], ["Año", p.anio]]
-          .filter(([a]) => a !== "Categoría" || p.categoria !== p.anio)
-          .map(([a, b]) => `<div><dt>${a}</dt><dd>${esc(b)}</dd></div>`).join("")}</dl>
-      </div>
-      <div class="linea aparece"></div>
-    </section>
-    <div class="detalle">
-      <div class="grilla grilla-2">${p.imagenes.map((s, n) => `
-        <div class="pieza"><span class="marco"><img src="${esc(s)}" alt="${esc(p.titulo)}, imagen ${n + 1}" decoding="async"></span></div>`).join("")}</div>
-      <aside>
-        <p class="intro-texto">${esc(p.texto)}</p>
-        <h2>Créditos</h2>
-        <dl>${p.creditos.map((c) => `<div><dt>${esc(c.rol)}</dt><dd>${esc(c.nombre)}</dd></div>`).join("")}</dl>
-      </aside>
-    </div>
-    <a class="siguiente" href="proyecto.html?p=${encodeURIComponent(sig.id)}"><span>Siguiente</span><span class="titulo">${esc(sig.titulo)}</span></a>`;
-  },
 
   contacto: () => `
     <section class="encabezado">
@@ -146,8 +108,21 @@ const paginas = {
     </div>`,
 };
 
-main.innerHTML = paginas[pagina]();
 main.insertAdjacentHTML("beforebegin", (["inicio", "info"].includes(pagina) ? portadaNombre() : "") + nav());
+let OBRAS = [];
+let sinFotos = false;
+if (pagina === "inicio") {
+  try {
+    const r = await fetch("datos/obras.json");
+    if (!r.ok) throw new Error(`obras.json: ${r.status}`);
+    OBRAS = await r.json();
+  } catch (e) {
+    console.error(e);
+    sinFotos = true;
+  }
+}
+main.innerHTML = paginas[pagina]();
+if (sinFotos) main.querySelector(".grilla").insertAdjacentHTML("beforebegin", '<p class="aviso">No se pudieron cargar las fotos. Probá recargar la página.</p>');
 main.insertAdjacentHTML("afterend", pie());
 
 /* ---------- masonry: cada pieza va a la columna más corta ---------- */
@@ -157,10 +132,6 @@ function acomodar(grilla) {
   const sep = parseFloat(estilo.getPropertyValue("--sep"));
   const aire = parseFloat(estilo.getPropertyValue("--aire"));
   const piezas = [...grilla.children].filter((e) => !e.hidden);
-  if (grilla.classList.contains("lista")) {
-    grilla.style.height = "";
-    return;
-  }
   const ancho = (grilla.clientWidth - sep * (cols - 1)) / cols;
   piezas.forEach((e) => (e.style.width = ancho + "px"));
   const altos = piezas.map((e) => e.offsetHeight);
@@ -184,7 +155,8 @@ grillas.forEach((g) => {
   g.querySelectorAll("img").forEach((img) => {
     const lista = () => {
       img.closest(".pieza").classList.add("cargada");
-      acomodar(g);
+      // Con las medidas puestas, el lugar ya está reservado.
+      if (!img.hasAttribute("width")) acomodar(g);
     };
     if (img.complete) lista();
     else {
@@ -193,29 +165,133 @@ grillas.forEach((g) => {
     }
   });
   // Las transiciones de posición se activan recién con la grilla ya armada.
-  addEventListener("load", () => requestAnimationFrame(() => g.classList.add("armada")));
+  const armar = () => requestAnimationFrame(() => g.classList.add("armada"));
+  if (document.readyState === "complete") armar();
+  else addEventListener("load", armar);
 });
 document.fonts?.ready.then(() => grillas.forEach(acomodar));
 
-/* ---------- filtros y vista ---------- */
+/* ---------- filtros ---------- */
 main.addEventListener("click", (ev) => {
-  const b = ev.target.closest("[data-filtro], [data-vista]");
-  if (!b) return;
-  if ("filtro" in b.dataset) return filtrar(b);
-  b.parentElement.querySelectorAll("button").forEach((o) => o.setAttribute("aria-pressed", o === b));
-  grillas[0].classList.toggle("lista", b.dataset.vista === "lista");
-  acomodar(grillas[0]);
+  const b = ev.target.closest("[data-filtro]");
+  if (b) filtrar(b);
 });
 function filtrar(boton) {
   boton.parentElement.querySelectorAll("button").forEach((o) => o.setAttribute("aria-pressed", o === boton));
-  [...grillas[0].children].forEach((e) => (e.hidden = e.dataset.categoria !== boton.dataset.filtro));
+  const categoria = boton.dataset.filtro;
+  // Las piezas están en el mismo orden que OBRAS.
+  [...grillas[0].children].forEach((e, i) => (e.hidden = !esDe(OBRAS[i], categoria)));
   acomodar(grillas[0]);
-  // El año queda en la dirección, para conservarlo al volver desde un proyecto.
-  history.replaceState(null, "", "#" + encodeURIComponent(boton.dataset.filtro));
+  // La categoría queda en la dirección, para poder compartirla o recargar.
+  const u = new URL(location.href);
+  u.hash = boton === filtros[0] ? "" : categoria;
+  history.replaceState(null, "", u);
 }
-// Al entrar se muestra el año más nuevo, salvo que la dirección traiga otro.
+// Al entrar se muestra la primera categoría, salvo que la dirección traiga otra o una foto que no esté en ella.
+const fotoPedida = () => new URLSearchParams(location.search).get("foto");
 const filtros = [...document.querySelectorAll("[data-filtro]")];
-if (filtros.length) filtrar(filtros.find((b) => "#" + encodeURIComponent(b.dataset.filtro) === location.hash) || filtros[0]);
+if (OBRAS.length) {
+  const inicial = filtros.find((b) => "#" + encodeURIComponent(b.dataset.filtro) === location.hash) || filtros[0];
+  const pedida = OBRAS.find((o) => o.id === fotoPedida());
+  filtrar(!pedida || esDe(pedida, inicial.dataset.filtro) ? inicial
+    : filtros.find((b) => esDe(pedida, b.dataset.filtro)) || inicial);
+}
+
+/* ---------- lightbox ----------
+   La foto abierta queda en la dirección (?foto=id): se puede compartir y "atrás" la cierra. */
+if (OBRAS.length) {
+  document.body.insertAdjacentHTML("beforeend", `
+    <dialog class="visor" aria-label="Foto ampliada">
+      <div class="visor-barra"><span class="visor-cuenta" aria-live="polite"></span><button class="enlace" data-visor="cerrar">Cerrar</button></div>
+      <div class="visor-foto"><img alt=""></div>
+      <div class="visor-barra"><span class="visor-flechas"><button data-visor="-1" aria-label="Foto anterior">←</button><button data-visor="1" aria-label="Foto siguiente">→</button></span></div>
+    </dialog>`);
+  const visor = document.querySelector(".visor");
+  const foto = visor.querySelector("img");
+  let lista = [];
+  let actual = 0;
+
+  const direccion = (id) => {
+    const u = new URL(location.href);
+    if (id) u.searchParams.set("foto", id);
+    else u.searchParams.delete("foto");
+    return u;
+  };
+  const mostrar = (i, sentido = 1) => {
+    actual = (i + lista.length) % lista.length;
+    const o = lista[actual];
+    foto.style.setProperty("--ancho", o.grande.ancho);
+    foto.style.setProperty("--alto", o.grande.alto);
+    foto.alt = textoFoto(o);
+    // Primero la de la grilla, que ya está cargada; la grande entra cuando termina de bajar.
+    foto.src = o.grilla.src;
+    const grande = new Image();
+    grande.onload = () => {
+      if (lista[actual] === o) foto.src = o.grande.src;
+      new Image().src = lista[(actual + sentido + lista.length) % lista.length].grande.src;
+    };
+    grande.src = o.grande.src;
+    visor.querySelector(".visor-cuenta").textContent = `${actual + 1} / ${lista.length}`;
+    visor.querySelector(".visor-flechas").hidden = lista.length < 2;
+  };
+  const abrir = (id) => {
+    const visibles = [...grillas[0].children].filter((e) => !e.hidden).map((e) => e.dataset.foto);
+    if (!visibles.includes(id)) return false;
+    lista = visibles.map((v) => OBRAS.find((o) => o.id === v));
+    mostrar(visibles.indexOf(id));
+    if (!visor.open) visor.showModal();
+    return true;
+  };
+  const pasar = (sentido) => {
+    if (lista.length < 2) return;
+    mostrar(actual + sentido, sentido);
+    history.replaceState(history.state, "", direccion(lista[actual].id));
+  };
+
+  main.addEventListener("click", (ev) => {
+    const pieza = ev.target.closest("[data-foto]");
+    // Con Cmd, Ctrl o Mayús se abre en otra pestaña, como cualquier enlace.
+    if (!pieza || ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.altKey) return;
+    ev.preventDefault();
+    if (abrir(pieza.dataset.foto)) history.pushState({ visor: true }, "", direccion(pieza.dataset.foto));
+  });
+  visor.addEventListener("click", (ev) => {
+    const accion = ev.target.closest("[data-visor]")?.dataset.visor;
+    if (accion === "cerrar") visor.close();
+    else if (accion) pasar(+accion);
+    else if (ev.target !== foto) visor.close();
+  });
+  visor.addEventListener("keydown", (ev) => {
+    const sentido = { ArrowLeft: -1, ArrowRight: 1 }[ev.key];
+    if (!sentido || ev.metaKey || ev.ctrlKey || ev.altKey) return;
+    ev.preventDefault();
+    pasar(sentido);
+  });
+  // Al cerrar (botón, Esc o clic afuera) la dirección vuelve a la de la grilla.
+  visor.addEventListener("close", () => {
+    if (!fotoPedida()) return;
+    if (history.state?.visor) history.back();
+    else history.replaceState(null, "", direccion(null));
+  });
+  addEventListener("popstate", () => {
+    if (!(fotoPedida() && abrir(fotoPedida())) && visor.open) visor.close();
+  });
+
+  let toque = null;
+  visor.addEventListener("touchstart", (ev) => {
+    toque = ev.touches.length === 1 && (window.visualViewport?.scale ?? 1) <= 1.01
+      ? { x: ev.touches[0].clientX, y: ev.touches[0].clientY } : null;
+  }, { passive: true });
+  visor.addEventListener("touchend", (ev) => {
+    if (!toque) return;
+    const x = ev.changedTouches[0].clientX - toque.x;
+    const y = ev.changedTouches[0].clientY - toque.y;
+    toque = null;
+    if (Math.abs(x) > 45 && Math.abs(x) > Math.abs(y) * 1.5) pasar(x < 0 ? 1 : -1);
+  });
+
+  if (fotoPedida() && !abrir(fotoPedida())) history.replaceState(null, "", direccion(null));
+}
 
 /* ---------- contacto: abre el programa de correo ---------- */
 main.querySelector("form")?.addEventListener("submit", (ev) => {

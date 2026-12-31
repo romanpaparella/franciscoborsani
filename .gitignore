@@ -1,5 +1,6 @@
-/port/
-/port-web/
+# Originales, script y lo demás que no se sube
+/no-subir/
+/.claude/
 .DS_Store
 .vercel
 .env*
