@@ -3,6 +3,7 @@
   "id": "6420087105df",
   "archivo": "0C116F6E-313F-44DA-8471-410DE3D46F7B.jpg",
   "anio": "",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/6420087105df.jpg",
@@ -19,6 +20,7 @@
   "id": "7ab794a1601d",
   "archivo": "009d831a-0e02-4b5c-9a22-71fb6902d77d(1).jpg",
   "anio": "2021",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/7ab794a1601d.jpg",
@@ -35,6 +37,7 @@
   "id": "6fcbe9478259",
   "archivo": "009d831a-0e02-4b5c-9a22-71fb6902d77d.jpg",
   "anio": "2021",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/6fcbe9478259.jpg",
@@ -51,6 +54,7 @@
   "id": "f8e3e47119af",
   "archivo": "02fc0f80-c166-44ca-ae51-e5398a491c3e.jpg",
   "anio": "2021",
+  "tipo": "escultura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/f8e3e47119af.jpg",
@@ -67,6 +71,7 @@
   "id": "b44d68c8f4a3",
   "archivo": "0A8DAB1E-CF8C-4A91-8D6C-C0866C34F245.jpg",
   "anio": "2021",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/b44d68c8f4a3.jpg",
@@ -83,6 +88,7 @@
   "id": "90d2033edfe7",
   "archivo": "2E0D5BCC-F30C-45EB-99B9-20C187BFBD2B.jpg",
   "anio": "2021",
+  "tipo": "escultura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/90d2033edfe7.jpg",
@@ -99,6 +105,7 @@
   "id": "41c50d37f9b7",
   "archivo": "2e89cce0-f7c7-48b6-a4be-e446c501db0e(1).jpg",
   "anio": "2021",
+  "tipo": "otro",
   "home": false,
   "grande": {
    "src": "img/obras/grande/41c50d37f9b7.jpg",
@@ -115,6 +122,7 @@
   "id": "392a4103863b",
   "archivo": "391F89CA-3A54-4918-B82C-88FB01879FD6(1).jpg",
   "anio": "2021",
+  "tipo": "escultura",
   "home": true,
   "grande": {
    "src": "img/obras/grande/392a4103863b.jpg",
@@ -131,6 +139,7 @@
   "id": "26eea7e7a7ea",
   "archivo": "5e1cf5d3-a40c-40b7-8b4d-3adf79cbb037.jpg",
   "anio": "2021",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/26eea7e7a7ea.jpg",
@@ -147,6 +156,7 @@
   "id": "eb588c675d58",
   "archivo": "8d80b8f3-9b9d-4258-aeed-9f3de844e39c.jpg",
   "anio": "2021",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/eb588c675d58.jpg",
@@ -163,6 +173,7 @@
   "id": "fb916bd9fc65",
   "archivo": "9466856e-5763-4067-88c9-56c6bd0b35bf.jpg",
   "anio": "2021",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/fb916bd9fc65.jpg",
@@ -179,6 +190,7 @@
   "id": "5da9f1638ded",
   "archivo": "b35b6815-9b07-48f0-bad4-61e4f1292c49.jpg",
   "anio": "2021",
+  "tipo": "otro",
   "home": false,
   "grande": {
    "src": "img/obras/grande/5da9f1638ded.jpg",
@@ -195,6 +207,7 @@
   "id": "e123cb5f70cf",
   "archivo": "ba243e68-a862-443c-91b6-ca33adb967aa.jpg",
   "anio": "2021",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/e123cb5f70cf.jpg",
@@ -211,6 +224,7 @@
   "id": "b9e8ee6bae6f",
   "archivo": "beeef70f-be0f-4aab-a076-6c4e3048a7a6.jpg",
   "anio": "2021",
+  "tipo": "otro",
   "home": false,
   "grande": {
    "src": "img/obras/grande/b9e8ee6bae6f.jpg",
@@ -227,6 +241,7 @@
   "id": "2247e2e3bbd9",
   "archivo": "c40473e5-4fcc-40b0-af1a-aea91868cae7.jpg",
   "anio": "2021",
+  "tipo": "otro",
   "home": false,
   "grande": {
    "src": "img/obras/grande/2247e2e3bbd9.jpg",
@@ -243,6 +258,7 @@
   "id": "e4957ea12990",
   "archivo": "DE4E856E-A592-4EDB-97A8-286BBC4D4C06.ARW",
   "anio": "2021",
+  "tipo": "escultura",
   "home": true,
   "grande": {
    "src": "img/obras/grande/e4957ea12990.jpg",
@@ -259,6 +275,7 @@
   "id": "ce309433e8b6",
   "archivo": "IMG_0623.jpeg",
   "anio": "2021",
+  "tipo": "escultura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/ce309433e8b6.jpg",
@@ -275,6 +292,7 @@
   "id": "98927d2ae256",
   "archivo": "IMG_0624.jpeg",
   "anio": "2021",
+  "tipo": "escultura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/98927d2ae256.jpg",
@@ -291,6 +309,7 @@
   "id": "a37403d9f47e",
   "archivo": "IMG_0625.jpeg",
   "anio": "2021",
+  "tipo": "escultura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/a37403d9f47e.jpg",
@@ -307,6 +326,7 @@
   "id": "a5f3c15a1df0",
   "archivo": "IMG_1931.JPG",
   "anio": "2021",
+  "tipo": "otro",
   "home": false,
   "grande": {
    "src": "img/obras/grande/a5f3c15a1df0.jpg",
@@ -323,6 +343,7 @@
   "id": "8704ebeb6165",
   "archivo": "IMG_1932.JPG",
   "anio": "2021",
+  "tipo": "escultura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/8704ebeb6165.jpg",
@@ -339,6 +360,7 @@
   "id": "f867c6c9b0eb",
   "archivo": "IMG_1934(1).JPG",
   "anio": "2021",
+  "tipo": "escultura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/f867c6c9b0eb.jpg",
@@ -355,6 +377,7 @@
   "id": "f105d1b7e60e",
   "archivo": "IMG_1935.JPG",
   "anio": "2021",
+  "tipo": "escultura",
   "home": true,
   "grande": {
    "src": "img/obras/grande/f105d1b7e60e.jpg",
@@ -371,6 +394,7 @@
   "id": "3ee17572f190",
   "archivo": "IMG_2054.PNG",
   "anio": "2021",
+  "tipo": "otro",
   "home": false,
   "grande": {
    "src": "img/obras/grande/3ee17572f190.jpg",
@@ -387,6 +411,7 @@
   "id": "067dcb8c34d1",
   "archivo": "IMG_3018.JPG",
   "anio": "2021",
+  "tipo": "otro",
   "home": true,
   "grande": {
    "src": "img/obras/grande/067dcb8c34d1.jpg",
@@ -403,6 +428,7 @@
   "id": "df440ddbdeab",
   "archivo": "IMG_4787.JPG",
   "anio": "2021",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/df440ddbdeab.jpg",
@@ -419,6 +445,7 @@
   "id": "bd87929be777",
   "archivo": "IMG_4788.JPG",
   "anio": "2021",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/bd87929be777.jpg",
@@ -435,6 +462,7 @@
   "id": "ca537d003674",
   "archivo": "IMG_4791.JPG",
   "anio": "2021",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/ca537d003674.jpg",
@@ -451,6 +479,7 @@
   "id": "0b43389dee1f",
   "archivo": "IMG_4792.JPG",
   "anio": "2021",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/0b43389dee1f.jpg",
@@ -467,6 +496,7 @@
   "id": "41130ce59f74",
   "archivo": "IMG_4793.JPG",
   "anio": "2021",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/41130ce59f74.jpg",
@@ -483,6 +513,7 @@
   "id": "a4a4d5c953fc",
   "archivo": "IMG_4794.JPG",
   "anio": "2021",
+  "tipo": "pintura",
   "home": true,
   "grande": {
    "src": "img/obras/grande/a4a4d5c953fc.jpg",
@@ -499,6 +530,7 @@
   "id": "85b8818c2de5",
   "archivo": "IMG_6325.JPG",
   "anio": "2021",
+  "tipo": "escultura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/85b8818c2de5.jpg",
@@ -515,6 +547,7 @@
   "id": "f0c6b6fd0b09",
   "archivo": "IMG_6491.JPG",
   "anio": "2021",
+  "tipo": "dibujo",
   "home": true,
   "grande": {
    "src": "img/obras/grande/f0c6b6fd0b09.jpg",
@@ -531,6 +564,7 @@
   "id": "ef84b9dd08eb",
   "archivo": "IMG_6492.JPG",
   "anio": "2021",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/ef84b9dd08eb.jpg",
@@ -547,6 +581,7 @@
   "id": "4acd4b834ba4",
   "archivo": "IMG_6493.JPG",
   "anio": "2021",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/4acd4b834ba4.jpg",
@@ -563,6 +598,7 @@
   "id": "a045ec402b01",
   "archivo": "IMG_8148.JPG",
   "anio": "2021",
+  "tipo": "escultura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/a045ec402b01.jpg",
@@ -579,6 +615,7 @@
   "id": "8f54c846d2fa",
   "archivo": "12FC3A10-5A96-45A2-B0C3-620034E7B732.jpg",
   "anio": "2022",
+  "tipo": "escultura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/8f54c846d2fa.jpg",
@@ -595,6 +632,7 @@
   "id": "2a914d1adb0e",
   "archivo": "1b2b6bf7-4e71-4972-badb-e764a401fb9b.jpg",
   "anio": "2022",
+  "tipo": "pintura",
   "home": true,
   "grande": {
    "src": "img/obras/grande/2a914d1adb0e.jpg",
@@ -611,6 +649,7 @@
   "id": "c550723a8be3",
   "archivo": "321CF3D4-115F-4695-A3C9-616F768A8870.jpg",
   "anio": "2022",
+  "tipo": "escultura",
   "home": true,
   "grande": {
    "src": "img/obras/grande/c550723a8be3.jpg",
@@ -627,6 +666,7 @@
   "id": "514919689f7e",
   "archivo": "3abeaaf9-1fa7-4ba0-8e1e-23df31a547d6(1).jpg",
   "anio": "2022",
+  "tipo": "escultura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/514919689f7e.jpg",
@@ -643,6 +683,7 @@
   "id": "2a589e95d6c4",
   "archivo": "3F48FFE1-1246-4A58-893D-7E08D8688BC3.jpg",
   "anio": "2022",
+  "tipo": "otro",
   "home": true,
   "grande": {
    "src": "img/obras/grande/2a589e95d6c4.jpg",
@@ -659,6 +700,7 @@
   "id": "13b2c712ea4a",
   "archivo": "478A4CD3-48CC-46F6-9BD6-6015419E25A4.jpg",
   "anio": "2022",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/13b2c712ea4a.jpg",
@@ -675,6 +717,7 @@
   "id": "fff94e2ca2f2",
   "archivo": "63aa3889-5e33-4c61-a96f-ab8a688cb6da.jpg",
   "anio": "2022",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/fff94e2ca2f2.jpg",
@@ -691,6 +734,7 @@
   "id": "1dcaab639519",
   "archivo": "83D8300B-800B-4047-81D7-683C330563C4.jpg",
   "anio": "2022",
+  "tipo": "escultura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/1dcaab639519.jpg",
@@ -707,6 +751,7 @@
   "id": "6a03c1cc3317",
   "archivo": "8F4E96F6-F9E3-40AC-AB6A-654477B0FF6A.jpg",
   "anio": "2022",
+  "tipo": "escultura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/6a03c1cc3317.jpg",
@@ -723,6 +768,7 @@
   "id": "7ec4a1b9068e",
   "archivo": "8f72b3b3-69be-4a9f-872e-4708b67ade88(1).jpg",
   "anio": "2022",
+  "tipo": "escultura",
   "home": true,
   "grande": {
    "src": "img/obras/grande/7ec4a1b9068e.jpg",
@@ -739,6 +785,7 @@
   "id": "5e82c78f7025",
   "archivo": "9798C631-D03A-4B73-A30F-471C7B1050FB.jpg",
   "anio": "2022",
+  "tipo": "escultura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/5e82c78f7025.jpg",
@@ -755,6 +802,7 @@
   "id": "ef821a723e68",
   "archivo": "9A4F9757-5327-4851-ADEA-088F678EA0FD.jpg",
   "anio": "2022",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/ef821a723e68.jpg",
@@ -771,6 +819,7 @@
   "id": "f99fa708ac9a",
   "archivo": "a16989e6-ba90-448a-b2f6-df0b7b6b303e.jpg",
   "anio": "2022",
+  "tipo": "escultura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/f99fa708ac9a.jpg",
@@ -787,6 +836,7 @@
   "id": "64c61cae88e6",
   "archivo": "A5C458A4-3052-4331-8056-17AC91393E49.jpg",
   "anio": "2022",
+  "tipo": "otro",
   "home": false,
   "grande": {
    "src": "img/obras/grande/64c61cae88e6.jpg",
@@ -803,6 +853,7 @@
   "id": "00849afeea21",
   "archivo": "ab9562a6-e757-4779-ae06-b7fa4523c464.jpg",
   "anio": "2022",
+  "tipo": "escultura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/00849afeea21.jpg",
@@ -819,6 +870,7 @@
   "id": "28c6c725f778",
   "archivo": "b43d9778-0c43-442d-bc2e-41f22d0045e9.jpg",
   "anio": "2022",
+  "tipo": "escultura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/28c6c725f778.jpg",
@@ -835,6 +887,7 @@
   "id": "cdc4ed6fa45c",
   "archivo": "BEC24DCE-EDBA-4317-8372-0AB07FAB97AE.jpg",
   "anio": "2022",
+  "tipo": "escultura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/cdc4ed6fa45c.jpg",
@@ -851,6 +904,7 @@
   "id": "583f34bfccf1",
   "archivo": "bf28b95e-4579-485b-a487-764a43a43f22.jpg",
   "anio": "2022",
+  "tipo": "otro",
   "home": false,
   "grande": {
    "src": "img/obras/grande/583f34bfccf1.jpg",
@@ -867,6 +921,7 @@
   "id": "733efb9939a3",
   "archivo": "C4DEB974-841C-4860-B830-EF96C886AC10.jpg",
   "anio": "2022",
+  "tipo": "escultura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/733efb9939a3.jpg",
@@ -883,6 +938,7 @@
   "id": "42ab29fa5a5a",
   "archivo": "cf234003-7a17-4ea3-b747-8a5fd9d7f120.jpg",
   "anio": "2022",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/42ab29fa5a5a.jpg",
@@ -899,6 +955,7 @@
   "id": "67214f9a9ab4",
   "archivo": "DBF74B44-E33F-4D57-BE86-3C617D4132B9.jpg",
   "anio": "2022",
+  "tipo": "escultura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/67214f9a9ab4.jpg",
@@ -915,6 +972,7 @@
   "id": "62fdf7e6ec55",
   "archivo": "f254bb35-3756-472d-827b-56587a1004e6.jpg",
   "anio": "2022",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/62fdf7e6ec55.jpg",
@@ -931,6 +989,7 @@
   "id": "9766ce8836db",
   "archivo": "FDB666AC-9BD9-4AFB-B3AC-6EE76417550F.jpg",
   "anio": "2022",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/9766ce8836db.jpg",
@@ -947,6 +1006,7 @@
   "id": "f730f53efd73",
   "archivo": "IMG_0261.jpeg",
   "anio": "2022",
+  "tipo": "escultura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/f730f53efd73.jpg",
@@ -963,6 +1023,7 @@
   "id": "ea497c3c0959",
   "archivo": "IMG_0265.jpeg",
   "anio": "2022",
+  "tipo": "escultura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/ea497c3c0959.jpg",
@@ -979,6 +1040,7 @@
   "id": "8776f16f10c2",
   "archivo": "IMG_0270.jpeg",
   "anio": "2022",
+  "tipo": "escultura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/8776f16f10c2.jpg",
@@ -995,6 +1057,7 @@
   "id": "bd37420fdfeb",
   "archivo": "IMG_0299.jpeg",
   "anio": "2022",
+  "tipo": "otro",
   "home": false,
   "grande": {
    "src": "img/obras/grande/bd37420fdfeb.jpg",
@@ -1011,6 +1074,7 @@
   "id": "7b174048f950",
   "archivo": "IMG_0356.jpeg",
   "anio": "2022",
+  "tipo": "escultura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/7b174048f950.jpg",
@@ -1027,6 +1091,7 @@
   "id": "a048998352d9",
   "archivo": "IMG_0362.jpeg",
   "anio": "2022",
+  "tipo": "otro",
   "home": false,
   "grande": {
    "src": "img/obras/grande/a048998352d9.jpg",
@@ -1043,6 +1108,7 @@
   "id": "3fdb8ca3d24f",
   "archivo": "IMG_0363.jpeg",
   "anio": "2022",
+  "tipo": "otro",
   "home": false,
   "grande": {
    "src": "img/obras/grande/3fdb8ca3d24f.jpg",
@@ -1059,6 +1125,7 @@
   "id": "0e1db81365b8",
   "archivo": "0DDE4A2C-4B5E-41EE-9E65-44BD454B1483.jpg",
   "anio": "2023",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/0e1db81365b8.jpg",
@@ -1075,6 +1142,7 @@
   "id": "6379380833d0",
   "archivo": "206C39F2-5A9D-4541-8FCB-279ECD3071E1(1).jpg",
   "anio": "2023",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/6379380833d0.jpg",
@@ -1091,6 +1159,7 @@
   "id": "9ffa045cc707",
   "archivo": "20FAF845-6607-463E-9D6D-4DB5C51BA15D.jpg",
   "anio": "2023",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/9ffa045cc707.jpg",
@@ -1107,6 +1176,7 @@
   "id": "455afe3d3cf9",
   "archivo": "4AF1A921-5292-4891-B1BA-F5AE979EA185.jpg",
   "anio": "2023",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/455afe3d3cf9.jpg",
@@ -1123,6 +1193,7 @@
   "id": "60aa1d90daf2",
   "archivo": "636E63B6-170F-4FA1-BE46-4EFCC486C343.jpg",
   "anio": "2023",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/60aa1d90daf2.jpg",
@@ -1139,6 +1210,7 @@
   "id": "542be33f5626",
   "archivo": "6F6A9A5E-C81D-4134-B668-1180B139E452.jpg",
   "anio": "2023",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/542be33f5626.jpg",
@@ -1155,6 +1227,7 @@
   "id": "c8aa2dd77f28",
   "archivo": "E6CE5B8E-B52A-4ACA-B900-0A86EF8DCC13.jpg",
   "anio": "2023",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/c8aa2dd77f28.jpg",
@@ -1171,6 +1244,7 @@
   "id": "9205178faf5b",
   "archivo": "F453B15E-C53F-426C-833E-ADD766EA32B7.jpg",
   "anio": "2023",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/9205178faf5b.jpg",
@@ -1187,6 +1261,7 @@
   "id": "93b1d06e8df7",
   "archivo": "F6D31840-555E-4A99-9EC4-7D5C370C46E4.jpg",
   "anio": "2023",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/93b1d06e8df7.jpg",
@@ -1203,6 +1278,7 @@
   "id": "242bb00ffde2",
   "archivo": "IMG_1054.PNG",
   "anio": "2023",
+  "tipo": "escultura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/242bb00ffde2.jpg",
@@ -1219,6 +1295,7 @@
   "id": "4252b64e60a1",
   "archivo": "IMG_1055.PNG",
   "anio": "2023",
+  "tipo": "escultura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/4252b64e60a1.jpg",
@@ -1235,6 +1312,7 @@
   "id": "63f0514598dc",
   "archivo": "IMG_1056.PNG",
   "anio": "2023",
+  "tipo": "escultura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/63f0514598dc.jpg",
@@ -1251,6 +1329,7 @@
   "id": "cbebf320bec5",
   "archivo": "IMG_1073.PNG",
   "anio": "2023",
+  "tipo": "escultura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/cbebf320bec5.jpg",
@@ -1267,6 +1346,7 @@
   "id": "edef26c9b8f9",
   "archivo": "IMG_1108(1).JPG",
   "anio": "2023",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/edef26c9b8f9.jpg",
@@ -1283,6 +1363,7 @@
   "id": "223eb61b5cb5",
   "archivo": "IMG_1108(2).JPG",
   "anio": "2023",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/223eb61b5cb5.jpg",
@@ -1299,6 +1380,7 @@
   "id": "7f2e1a93c2e4",
   "archivo": "IMG_2286.JPG",
   "anio": "2023",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/7f2e1a93c2e4.jpg",
@@ -1315,6 +1397,7 @@
   "id": "c71c5b8f3762",
   "archivo": "2A6387B4-58C3-40A8-9605-FCE037B0C891.jpg",
   "anio": "2024",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/c71c5b8f3762.jpg",
@@ -1331,6 +1414,7 @@
   "id": "7c63e5efe5c7",
   "archivo": "3470DD9D-F3F3-4987-B4D1-C140FBD31F50.jpg",
   "anio": "2024",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/7c63e5efe5c7.jpg",
@@ -1347,6 +1431,7 @@
   "id": "d6b877d9407d",
   "archivo": "6ad09931-d1d3-4bfe-aa95-f30677880d47(1).jpg",
   "anio": "2024",
+  "tipo": "escultura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/d6b877d9407d.jpg",
@@ -1363,6 +1448,7 @@
   "id": "657dbb9e60a8",
   "archivo": "7dd2c8f6-e173-4d90-ac1c-4f1694720d1c.jpg",
   "anio": "2024",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/657dbb9e60a8.jpg",
@@ -1379,6 +1465,7 @@
   "id": "35aeb281491f",
   "archivo": "814E85A5-0CA3-4FB8-A4FC-A236F7D9F26C.jpg",
   "anio": "2024",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/35aeb281491f.jpg",
@@ -1395,6 +1482,7 @@
   "id": "cf97bc9ec429",
   "archivo": "CD725A45-F1E8-4358-842F-D650A6A9178D.jpg",
   "anio": "2024",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/cf97bc9ec429.jpg",
@@ -1411,6 +1499,7 @@
   "id": "e7ec21f369a5",
   "archivo": "d0d2b6ed-3bc8-4f87-995e-5c3431440276.jpg",
   "anio": "2024",
+  "tipo": "escultura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/e7ec21f369a5.jpg",
@@ -1427,6 +1516,7 @@
   "id": "8f3f2292a4f2",
   "archivo": "DCDF84DA-562F-49C1-8501-0751966E41C4(1).jpg",
   "anio": "2024",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/8f3f2292a4f2.jpg",
@@ -1443,6 +1533,7 @@
   "id": "59d0e3cc8419",
   "archivo": "ea0afbdd-6431-4971-a6f2-9a7067646790.jpg",
   "anio": "2024",
+  "tipo": "escultura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/59d0e3cc8419.jpg",
@@ -1459,6 +1550,7 @@
   "id": "5e5f56133687",
   "archivo": "IMG_5553.JPG",
   "anio": "2024",
+  "tipo": "escultura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/5e5f56133687.jpg",
@@ -1475,6 +1567,7 @@
   "id": "648178ceff26",
   "archivo": "IMG_5554.JPG",
   "anio": "2024",
+  "tipo": "escultura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/648178ceff26.jpg",
@@ -1491,6 +1584,7 @@
   "id": "be8c14ec2de3",
   "archivo": "IMG_5556.JPG",
   "anio": "2024",
+  "tipo": "escultura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/be8c14ec2de3.jpg",
@@ -1507,6 +1601,7 @@
   "id": "2cdde94cf8c2",
   "archivo": "IMG_5561.JPG",
   "anio": "2024",
+  "tipo": "escultura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/2cdde94cf8c2.jpg",
@@ -1523,6 +1618,7 @@
   "id": "9c459e3afdae",
   "archivo": "ED3D7ABF-4B9F-41CF-8C28-C10D5B9E1089.jpg",
   "anio": "2025",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/9c459e3afdae.jpg",
@@ -1539,6 +1635,7 @@
   "id": "4ad04835a943",
   "archivo": "aee17551-a6be-4333-916f-9355a97eb6c7.jpg",
   "anio": "2026",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/4ad04835a943.jpg",
@@ -1555,6 +1652,7 @@
   "id": "d808fbf2dade",
   "archivo": "B814E785-E137-4F2B-B60F-BC1534E23D9B.jpg",
   "anio": "2026",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/d808fbf2dade.jpg",
@@ -1571,6 +1669,7 @@
   "id": "37d38665773e",
   "archivo": "IMG_9843(1).jpg",
   "anio": "",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/37d38665773e.jpg",
@@ -1587,6 +1686,7 @@
   "id": "4ac6a89a59c5",
   "archivo": "FullSizeRender.jpg",
   "anio": "2021",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/4ac6a89a59c5.jpg",
@@ -1603,6 +1703,7 @@
   "id": "46e234568e66",
   "archivo": "IMG_0230.jpg",
   "anio": "2021",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/46e234568e66.jpg",
@@ -1619,6 +1720,7 @@
   "id": "dc582a5a0ff7",
   "archivo": "IMG_0338.jpg",
   "anio": "2021",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/dc582a5a0ff7.jpg",
@@ -1635,6 +1737,7 @@
   "id": "6ec4b8e7fa71",
   "archivo": "IMG_0415.jpg",
   "anio": "2021",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/6ec4b8e7fa71.jpg",
@@ -1651,6 +1754,7 @@
   "id": "f249c012654f",
   "archivo": "IMG_0456.jpg",
   "anio": "2021",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/f249c012654f.jpg",
@@ -1667,6 +1771,7 @@
   "id": "32e8135d7b7d",
   "archivo": "IMG_0475.jpg",
   "anio": "2021",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/32e8135d7b7d.jpg",
@@ -1683,6 +1788,7 @@
   "id": "1d7dadd06cac",
   "archivo": "IMG_0750.jpg",
   "anio": "2021",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/1d7dadd06cac.jpg",
@@ -1699,6 +1805,7 @@
   "id": "13ce9e2199b6",
   "archivo": "IMG_0762.jpg",
   "anio": "2021",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/13ce9e2199b6.jpg",
@@ -1715,6 +1822,7 @@
   "id": "68f0d8acec47",
   "archivo": "IMG_0801.jpg",
   "anio": "2021",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/68f0d8acec47.jpg",
@@ -1731,6 +1839,7 @@
   "id": "5e6549107fde",
   "archivo": "IMG_0950.jpg",
   "anio": "2021",
+  "tipo": "otro",
   "home": false,
   "grande": {
    "src": "img/obras/grande/5e6549107fde.jpg",
@@ -1747,6 +1856,7 @@
   "id": "a6043edb0657",
   "archivo": "IMG_0961.jpg",
   "anio": "2021",
+  "tipo": "otro",
   "home": false,
   "grande": {
    "src": "img/obras/grande/a6043edb0657.jpg",
@@ -1763,6 +1873,7 @@
   "id": "d1c0f32a4102",
   "archivo": "IMG_0980.jpg",
   "anio": "2021",
+  "tipo": "escultura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/d1c0f32a4102.jpg",
@@ -1779,6 +1890,7 @@
   "id": "1abf9e9fc8f7",
   "archivo": "IMG_0982.jpg",
   "anio": "2021",
+  "tipo": "escultura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/1abf9e9fc8f7.jpg",
@@ -1795,6 +1907,7 @@
   "id": "2e950cc16b70",
   "archivo": "IMG_0984.jpg",
   "anio": "2021",
+  "tipo": "escultura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/2e950cc16b70.jpg",
@@ -1811,6 +1924,7 @@
   "id": "aa3e1a641305",
   "archivo": "IMG_0985.jpg",
   "anio": "2021",
+  "tipo": "escultura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/aa3e1a641305.jpg",
@@ -1827,6 +1941,7 @@
   "id": "d0a9c3af226c",
   "archivo": "IMG_0986.jpg",
   "anio": "2021",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/d0a9c3af226c.jpg",
@@ -1843,6 +1958,7 @@
   "id": "61cd1b1a9c49",
   "archivo": "IMG_0991.jpg",
   "anio": "2021",
+  "tipo": "escultura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/61cd1b1a9c49.jpg",
@@ -1859,6 +1975,7 @@
   "id": "d71986ab4d52",
   "archivo": "IMG_1011.jpg",
   "anio": "2021",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/d71986ab4d52.jpg",
@@ -1875,6 +1992,7 @@
   "id": "983852ae3510",
   "archivo": "IMG_1016.jpg",
   "anio": "2021",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/983852ae3510.jpg",
@@ -1891,6 +2009,7 @@
   "id": "3c4b91f01f44",
   "archivo": "IMG_1020.jpg",
   "anio": "2021",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/3c4b91f01f44.jpg",
@@ -1907,6 +2026,7 @@
   "id": "644f87b26ff6",
   "archivo": "IMG_1023.jpg",
   "anio": "2021",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/644f87b26ff6.jpg",
@@ -1923,6 +2043,7 @@
   "id": "717b1267d60a",
   "archivo": "IMG_1378.jpg",
   "anio": "2021",
+  "tipo": "escultura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/717b1267d60a.jpg",
@@ -1939,6 +2060,7 @@
   "id": "3fffa87101fe",
   "archivo": "IMG_1379.jpg",
   "anio": "2021",
+  "tipo": "escultura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/3fffa87101fe.jpg",
@@ -1955,6 +2077,7 @@
   "id": "a2b7b69bde38",
   "archivo": "IMG_1436.jpg",
   "anio": "2021",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/a2b7b69bde38.jpg",
@@ -1971,6 +2094,7 @@
   "id": "0fdd86ac2cf5",
   "archivo": "IMG_1662(1).jpg",
   "anio": "2021",
+  "tipo": "escultura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/0fdd86ac2cf5.jpg",
@@ -1987,6 +2111,7 @@
   "id": "59dd1d06b12b",
   "archivo": "IMG_1691.jpg",
   "anio": "2021",
+  "tipo": "escultura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/59dd1d06b12b.jpg",
@@ -2003,6 +2128,7 @@
   "id": "9c4338f77317",
   "archivo": "IMG_1695.jpg",
   "anio": "2021",
+  "tipo": "escultura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/9c4338f77317.jpg",
@@ -2019,6 +2145,7 @@
   "id": "c5d51d1aa5ac",
   "archivo": "IMG_2419.jpg",
   "anio": "2021",
+  "tipo": "otro",
   "home": false,
   "grande": {
    "src": "img/obras/grande/c5d51d1aa5ac.jpg",
@@ -2035,6 +2162,7 @@
   "id": "d0b659194f32",
   "archivo": "IMG_2838.jpg",
   "anio": "2021",
+  "tipo": "otro",
   "home": false,
   "grande": {
    "src": "img/obras/grande/d0b659194f32.jpg",
@@ -2051,6 +2179,7 @@
   "id": "bd647df41ee3",
   "archivo": "IMG_2860.jpg",
   "anio": "2021",
+  "tipo": "otro",
   "home": false,
   "grande": {
    "src": "img/obras/grande/bd647df41ee3.jpg",
@@ -2067,6 +2196,7 @@
   "id": "ecd41c9941c6",
   "archivo": "IMG_2866.jpg",
   "anio": "2021",
+  "tipo": "otro",
   "home": false,
   "grande": {
    "src": "img/obras/grande/ecd41c9941c6.jpg",
@@ -2083,6 +2213,7 @@
   "id": "e735484972f9",
   "archivo": "IMG_2950.jpg",
   "anio": "2021",
+  "tipo": "otro",
   "home": false,
   "grande": {
    "src": "img/obras/grande/e735484972f9.jpg",
@@ -2099,6 +2230,7 @@
   "id": "58a5f322c9ab",
   "archivo": "IMG_2965.jpg",
   "anio": "2021",
+  "tipo": "otro",
   "home": false,
   "grande": {
    "src": "img/obras/grande/58a5f322c9ab.jpg",
@@ -2115,6 +2247,7 @@
   "id": "d6922c7ed970",
   "archivo": "IMG_3002.jpg",
   "anio": "2021",
+  "tipo": "otro",
   "home": false,
   "grande": {
    "src": "img/obras/grande/d6922c7ed970.jpg",
@@ -2131,6 +2264,7 @@
   "id": "293f8780ea02",
   "archivo": "IMG_3004.jpg",
   "anio": "2021",
+  "tipo": "otro",
   "home": false,
   "grande": {
    "src": "img/obras/grande/293f8780ea02.jpg",
@@ -2147,6 +2281,7 @@
   "id": "b120992d4a3d",
   "archivo": "IMG_3031.jpg",
   "anio": "2021",
+  "tipo": "otro",
   "home": false,
   "grande": {
    "src": "img/obras/grande/b120992d4a3d.jpg",
@@ -2163,6 +2298,7 @@
   "id": "867a172b54b2",
   "archivo": "IMG_3459.jpg",
   "anio": "2021",
+  "tipo": "escultura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/867a172b54b2.jpg",
@@ -2179,6 +2315,7 @@
   "id": "51b43e557bdc",
   "archivo": "IMG_3461.jpg",
   "anio": "2021",
+  "tipo": "escultura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/51b43e557bdc.jpg",
@@ -2195,6 +2332,7 @@
   "id": "78e4855739b0",
   "archivo": "IMG_3742.jpg",
   "anio": "2021",
+  "tipo": "otro",
   "home": false,
   "grande": {
    "src": "img/obras/grande/78e4855739b0.jpg",
@@ -2211,6 +2349,7 @@
   "id": "17726639fb24",
   "archivo": "IMG_3961.jpg",
   "anio": "2021",
+  "tipo": "otro",
   "home": false,
   "grande": {
    "src": "img/obras/grande/17726639fb24.jpg",
@@ -2227,6 +2366,7 @@
   "id": "3c13e5ceea60",
   "archivo": "IMG_5454.jpg",
   "anio": "2021",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/3c13e5ceea60.jpg",
@@ -2243,6 +2383,7 @@
   "id": "2b92d90fe8cc",
   "archivo": "IMG_6168.jpg",
   "anio": "2021",
+  "tipo": "escultura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/2b92d90fe8cc.jpg",
@@ -2259,6 +2400,7 @@
   "id": "b106170a3560",
   "archivo": "IMG_6439.jpg",
   "anio": "2021",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/b106170a3560.jpg",
@@ -2275,6 +2417,7 @@
   "id": "9eb502a3461e",
   "archivo": "IMG_6441.jpg",
   "anio": "2021",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/9eb502a3461e.jpg",
@@ -2291,6 +2434,7 @@
   "id": "2cbca094bf57",
   "archivo": "IMG_6443.jpg",
   "anio": "2021",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/2cbca094bf57.jpg",
@@ -2307,6 +2451,7 @@
   "id": "e07da9ccfb80",
   "archivo": "IMG_6446.jpg",
   "anio": "2021",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/e07da9ccfb80.jpg",
@@ -2323,6 +2468,7 @@
   "id": "71e389c3bc1b",
   "archivo": "IMG_6449.jpg",
   "anio": "2021",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/71e389c3bc1b.jpg",
@@ -2339,6 +2485,7 @@
   "id": "fe192d0dd85f",
   "archivo": "IMG_6493-heic.jpg",
   "anio": "2021",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/fe192d0dd85f.jpg",
@@ -2355,6 +2502,7 @@
   "id": "a95cee98ee15",
   "archivo": "IMG_6495.jpg",
   "anio": "2021",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/a95cee98ee15.jpg",
@@ -2371,6 +2519,7 @@
   "id": "d6e8fe762bc9",
   "archivo": "IMG_6499.jpg",
   "anio": "2021",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/d6e8fe762bc9.jpg",
@@ -2387,6 +2536,7 @@
   "id": "51e1fa7587e8",
   "archivo": "IMG_6501.jpg",
   "anio": "2021",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/51e1fa7587e8.jpg",
@@ -2403,6 +2553,7 @@
   "id": "d766eb339ad6",
   "archivo": "IMG_6502.jpg",
   "anio": "2021",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/d766eb339ad6.jpg",
@@ -2419,6 +2570,7 @@
   "id": "065f3c5872b5",
   "archivo": "IMG_6503.jpg",
   "anio": "2021",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/065f3c5872b5.jpg",
@@ -2435,6 +2587,7 @@
   "id": "b4b957beca38",
   "archivo": "IMG_6504.jpg",
   "anio": "2021",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/b4b957beca38.jpg",
@@ -2451,6 +2604,7 @@
   "id": "646d9d34821a",
   "archivo": "IMG_6505.jpg",
   "anio": "2021",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/646d9d34821a.jpg",
@@ -2467,6 +2621,7 @@
   "id": "fa23a8a30745",
   "archivo": "IMG_7191.jpg",
   "anio": "2021",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/fa23a8a30745.jpg",
@@ -2483,6 +2638,7 @@
   "id": "88963ca819b5",
   "archivo": "IMG_7226.jpg",
   "anio": "2021",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/88963ca819b5.jpg",
@@ -2499,6 +2655,7 @@
   "id": "ab6ed696bba2",
   "archivo": "IMG_7229.jpg",
   "anio": "2021",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/ab6ed696bba2.jpg",
@@ -2515,6 +2672,7 @@
   "id": "b5e84ba7868f",
   "archivo": "IMG_7322.jpg",
   "anio": "2021",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/b5e84ba7868f.jpg",
@@ -2531,6 +2689,7 @@
   "id": "21b2f57afbff",
   "archivo": "IMG_7325.jpg",
   "anio": "2021",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/21b2f57afbff.jpg",
@@ -2547,6 +2706,7 @@
   "id": "37758c4ef3d7",
   "archivo": "IMG_7326.jpg",
   "anio": "2021",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/37758c4ef3d7.jpg",
@@ -2563,6 +2723,7 @@
   "id": "e124ae7e8dce",
   "archivo": "IMG_7328.jpg",
   "anio": "2021",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/e124ae7e8dce.jpg",
@@ -2579,6 +2740,7 @@
   "id": "738fc4df220f",
   "archivo": "IMG_7329.jpg",
   "anio": "2021",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/738fc4df220f.jpg",
@@ -2595,6 +2757,7 @@
   "id": "b1cb0b193e5a",
   "archivo": "IMG_7349.jpg",
   "anio": "2021",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/b1cb0b193e5a.jpg",
@@ -2611,6 +2774,7 @@
   "id": "cf1dd997a8cc",
   "archivo": "IMG_7367.jpg",
   "anio": "2021",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/cf1dd997a8cc.jpg",
@@ -2627,6 +2791,7 @@
   "id": "3ed7e811bb34",
   "archivo": "IMG_8021.jpg",
   "anio": "2021",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/3ed7e811bb34.jpg",
@@ -2643,6 +2808,7 @@
   "id": "7ff557bbf252",
   "archivo": "IMG_8043.jpg",
   "anio": "2021",
+  "tipo": "escultura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/7ff557bbf252.jpg",
@@ -2659,6 +2825,7 @@
   "id": "d342ae763a91",
   "archivo": "IMG_8048.jpg",
   "anio": "2021",
+  "tipo": "escultura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/d342ae763a91.jpg",
@@ -2675,6 +2842,7 @@
   "id": "4f7b415f8159",
   "archivo": "IMG_8053.jpg",
   "anio": "2021",
+  "tipo": "escultura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/4f7b415f8159.jpg",
@@ -2691,6 +2859,7 @@
   "id": "9680ac9d2581",
   "archivo": "IMG_8068.jpg",
   "anio": "2021",
+  "tipo": "escultura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/9680ac9d2581.jpg",
@@ -2707,6 +2876,7 @@
   "id": "c010c2631969",
   "archivo": "IMG_8154.jpg",
   "anio": "2021",
+  "tipo": "escultura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/c010c2631969.jpg",
@@ -2723,6 +2893,7 @@
   "id": "43f45f0c340e",
   "archivo": "IMG_8183.jpg",
   "anio": "2021",
+  "tipo": "escultura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/43f45f0c340e.jpg",
@@ -2739,6 +2910,7 @@
   "id": "78d3ed234b97",
   "archivo": "IMG_8856.jpg",
   "anio": "2021",
+  "tipo": "escultura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/78d3ed234b97.jpg",
@@ -2755,6 +2927,7 @@
   "id": "c03c1a862d73",
   "archivo": "FullSizeRender(1).jpg",
   "anio": "2022",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/c03c1a862d73.jpg",
@@ -2771,6 +2944,7 @@
   "id": "8031bc43dd26",
   "archivo": "FullSizeRender.jpg",
   "anio": "2022",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/8031bc43dd26.jpg",
@@ -2787,6 +2961,7 @@
   "id": "fcf1e513af00",
   "archivo": "IMG_0360.jpg",
   "anio": "2022",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/fcf1e513af00.jpg",
@@ -2803,6 +2978,7 @@
   "id": "f58fe588eeac",
   "archivo": "IMG_1369.jpg",
   "anio": "2022",
+  "tipo": "escultura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/f58fe588eeac.jpg",
@@ -2819,6 +2995,7 @@
   "id": "859912f1745a",
   "archivo": "IMG_1654.jpg",
   "anio": "2022",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/859912f1745a.jpg",
@@ -2835,6 +3012,7 @@
   "id": "ac958781d817",
   "archivo": "IMG_1901(1).jpg",
   "anio": "2022",
+  "tipo": "escultura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/ac958781d817.jpg",
@@ -2851,6 +3029,7 @@
   "id": "8cd0cf3b964c",
   "archivo": "IMG_4993.jpg",
   "anio": "2022",
+  "tipo": "escultura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/8cd0cf3b964c.jpg",
@@ -2867,6 +3046,7 @@
   "id": "e44c129501eb",
   "archivo": "IMG_5224(1).jpg",
   "anio": "2022",
+  "tipo": "escultura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/e44c129501eb.jpg",
@@ -2883,6 +3063,7 @@
   "id": "5e5c96440640",
   "archivo": "IMG_6940.jpg",
   "anio": "2022",
+  "tipo": "otro",
   "home": false,
   "grande": {
    "src": "img/obras/grande/5e5c96440640.jpg",
@@ -2899,6 +3080,7 @@
   "id": "93672805112a",
   "archivo": "IMG_6947.jpg",
   "anio": "2022",
+  "tipo": "escultura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/93672805112a.jpg",
@@ -2915,6 +3097,7 @@
   "id": "4abff2e6e5de",
   "archivo": "IMG_6973.jpg",
   "anio": "2022",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/4abff2e6e5de.jpg",
@@ -2931,6 +3114,7 @@
   "id": "47b6a767450b",
   "archivo": "IMG_6980.jpg",
   "anio": "2022",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/47b6a767450b.jpg",
@@ -2947,6 +3131,7 @@
   "id": "5569654245db",
   "archivo": "IMG_6984.jpg",
   "anio": "2022",
+  "tipo": "escultura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/5569654245db.jpg",
@@ -2963,6 +3148,7 @@
   "id": "9f0c4662d6a8",
   "archivo": "IMG_6987.jpg",
   "anio": "2022",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/9f0c4662d6a8.jpg",
@@ -2979,6 +3165,7 @@
   "id": "d8ffab1b855a",
   "archivo": "IMG_6995.jpg",
   "anio": "2022",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/d8ffab1b855a.jpg",
@@ -2995,6 +3182,7 @@
   "id": "4eb5677ea85d",
   "archivo": "IMG_7008.jpg",
   "anio": "2022",
+  "tipo": "escultura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/4eb5677ea85d.jpg",
@@ -3011,6 +3199,7 @@
   "id": "a54e32103b2b",
   "archivo": "IMG_7063.jpg",
   "anio": "2022",
+  "tipo": "otro",
   "home": false,
   "grande": {
    "src": "img/obras/grande/a54e32103b2b.jpg",
@@ -3027,6 +3216,7 @@
   "id": "2b28209c54ac",
   "archivo": "IMG_7331.jpg",
   "anio": "2022",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/2b28209c54ac.jpg",
@@ -3043,6 +3233,7 @@
   "id": "31b50ba37da3",
   "archivo": "IMG_7838.jpg",
   "anio": "2022",
+  "tipo": "escultura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/31b50ba37da3.jpg",
@@ -3059,6 +3250,7 @@
   "id": "5c42933bbe4f",
   "archivo": "IMG_8362.jpg",
   "anio": "2022",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/5c42933bbe4f.jpg",
@@ -3075,6 +3267,7 @@
   "id": "9bb070593710",
   "archivo": "IMG_8437.jpg",
   "anio": "2022",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/9bb070593710.jpg",
@@ -3091,6 +3284,7 @@
   "id": "bbbef2df9ae0",
   "archivo": "IMG_8438.jpg",
   "anio": "2022",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/bbbef2df9ae0.jpg",
@@ -3107,6 +3301,7 @@
   "id": "6772235510b1",
   "archivo": "IMG_8439.jpg",
   "anio": "2022",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/6772235510b1.jpg",
@@ -3123,6 +3318,7 @@
   "id": "99e0dcfdf7b3",
   "archivo": "IMG_8440.jpg",
   "anio": "2022",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/99e0dcfdf7b3.jpg",
@@ -3139,6 +3335,7 @@
   "id": "d27daa59683f",
   "archivo": "IMG_8442.jpg",
   "anio": "2022",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/d27daa59683f.jpg",
@@ -3155,6 +3352,7 @@
   "id": "a7fcb2d8de7d",
   "archivo": "IMG_8443.jpg",
   "anio": "2022",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/a7fcb2d8de7d.jpg",
@@ -3171,6 +3369,7 @@
   "id": "1d31bee799fc",
   "archivo": "IMG_8860.jpg",
   "anio": "2022",
+  "tipo": "escultura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/1d31bee799fc.jpg",
@@ -3187,6 +3386,7 @@
   "id": "e1e3b0ee2ddc",
   "archivo": "IMG_8903.jpg",
   "anio": "2022",
+  "tipo": "otro",
   "home": false,
   "grande": {
    "src": "img/obras/grande/e1e3b0ee2ddc.jpg",
@@ -3203,6 +3403,7 @@
   "id": "6512de8a84d9",
   "archivo": "IMG_8914.jpg",
   "anio": "2022",
+  "tipo": "otro",
   "home": false,
   "grande": {
    "src": "img/obras/grande/6512de8a84d9.jpg",
@@ -3219,6 +3420,7 @@
   "id": "ea6f350eeef3",
   "archivo": "IMG_8928.jpg",
   "anio": "2022",
+  "tipo": "otro",
   "home": false,
   "grande": {
    "src": "img/obras/grande/ea6f350eeef3.jpg",
@@ -3235,6 +3437,7 @@
   "id": "bc9e6c50212f",
   "archivo": "IMG_8932.jpg",
   "anio": "2022",
+  "tipo": "otro",
   "home": false,
   "grande": {
    "src": "img/obras/grande/bc9e6c50212f.jpg",
@@ -3251,6 +3454,7 @@
   "id": "8025254b4498",
   "archivo": "IMG_8933.jpg",
   "anio": "2022",
+  "tipo": "otro",
   "home": false,
   "grande": {
    "src": "img/obras/grande/8025254b4498.jpg",
@@ -3267,6 +3471,7 @@
   "id": "d771a8267c6b",
   "archivo": "IMG_8939.jpg",
   "anio": "2022",
+  "tipo": "escultura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/d771a8267c6b.jpg",
@@ -3283,6 +3488,7 @@
   "id": "16fb492ed250",
   "archivo": "IMG_8942.jpg",
   "anio": "2022",
+  "tipo": "otro",
   "home": false,
   "grande": {
    "src": "img/obras/grande/16fb492ed250.jpg",
@@ -3299,6 +3505,7 @@
   "id": "26772fa15bed",
   "archivo": "IMG_8943.jpg",
   "anio": "2022",
+  "tipo": "otro",
   "home": false,
   "grande": {
    "src": "img/obras/grande/26772fa15bed.jpg",
@@ -3315,6 +3522,7 @@
   "id": "6fb558477c57",
   "archivo": "IMG_0414.jpg",
   "anio": "2023",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/6fb558477c57.jpg",
@@ -3331,6 +3539,7 @@
   "id": "581cf42a8e87",
   "archivo": "IMG_0455.jpg",
   "anio": "2023",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/581cf42a8e87.jpg",
@@ -3347,6 +3556,7 @@
   "id": "37c2f6fa7cf2",
   "archivo": "IMG_1104.jpg",
   "anio": "2023",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/37c2f6fa7cf2.jpg",
@@ -3363,6 +3573,7 @@
   "id": "8be465811cc8",
   "archivo": "IMG_1109.jpg",
   "anio": "2023",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/8be465811cc8.jpg",
@@ -3379,6 +3590,7 @@
   "id": "efdcdd9eb92a",
   "archivo": "IMG_1110.jpg",
   "anio": "2023",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/efdcdd9eb92a.jpg",
@@ -3395,6 +3607,7 @@
   "id": "13136a543ca8",
   "archivo": "IMG_1112.jpg",
   "anio": "2023",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/13136a543ca8.jpg",
@@ -3411,6 +3624,7 @@
   "id": "c12aa2640b93",
   "archivo": "IMG_1114.jpg",
   "anio": "2023",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/c12aa2640b93.jpg",
@@ -3427,6 +3641,7 @@
   "id": "99591f01d6ef",
   "archivo": "IMG_1115.jpg",
   "anio": "2023",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/99591f01d6ef.jpg",
@@ -3443,6 +3658,7 @@
   "id": "9732f26f075f",
   "archivo": "IMG_2340.jpg",
   "anio": "2023",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/9732f26f075f.jpg",
@@ -3459,6 +3675,7 @@
   "id": "8c860922ef14",
   "archivo": "IMG_2347(1).jpg",
   "anio": "2023",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/8c860922ef14.jpg",
@@ -3475,6 +3692,7 @@
   "id": "5845574fec3d",
   "archivo": "IMG_2347.jpg",
   "anio": "2023",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/5845574fec3d.jpg",
@@ -3491,6 +3709,7 @@
   "id": "4e312721794a",
   "archivo": "IMG_2349.jpg",
   "anio": "2023",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/4e312721794a.jpg",
@@ -3507,6 +3726,7 @@
   "id": "fe73db210f1a",
   "archivo": "IMG_2350.jpg",
   "anio": "2023",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/fe73db210f1a.jpg",
@@ -3523,6 +3743,7 @@
   "id": "c486d65831a9",
   "archivo": "IMG_2354.jpg",
   "anio": "2023",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/c486d65831a9.jpg",
@@ -3539,6 +3760,7 @@
   "id": "4d994c20e5d0",
   "archivo": "IMG_2355.jpg",
   "anio": "2023",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/4d994c20e5d0.jpg",
@@ -3555,6 +3777,7 @@
   "id": "92408c66483c",
   "archivo": "IMG_2357.jpg",
   "anio": "2023",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/92408c66483c.jpg",
@@ -3571,6 +3794,7 @@
   "id": "cbe10beea62a",
   "archivo": "IMG_2358.jpg",
   "anio": "2023",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/cbe10beea62a.jpg",
@@ -3587,6 +3811,7 @@
   "id": "3deb44963e70",
   "archivo": "IMG_2362.jpg",
   "anio": "2023",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/3deb44963e70.jpg",
@@ -3603,6 +3828,7 @@
   "id": "61dd15a19870",
   "archivo": "IMG_2364.jpg",
   "anio": "2023",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/61dd15a19870.jpg",
@@ -3619,6 +3845,7 @@
   "id": "a8fe8c376796",
   "archivo": "IMG_2367.jpg",
   "anio": "2023",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/a8fe8c376796.jpg",
@@ -3635,6 +3862,7 @@
   "id": "36b3b19f961a",
   "archivo": "IMG_2368.jpg",
   "anio": "2023",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/36b3b19f961a.jpg",
@@ -3651,6 +3879,7 @@
   "id": "93d0a6c66d60",
   "archivo": "IMG_2369.jpg",
   "anio": "2023",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/93d0a6c66d60.jpg",
@@ -3667,6 +3896,7 @@
   "id": "ab5f5a577f1b",
   "archivo": "IMG_2370.jpg",
   "anio": "2023",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/ab5f5a577f1b.jpg",
@@ -3683,6 +3913,7 @@
   "id": "daaa27fc62e1",
   "archivo": "IMG_5454.jpg",
   "anio": "2023",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/daaa27fc62e1.jpg",
@@ -3699,6 +3930,7 @@
   "id": "df3637e695e9",
   "archivo": "IMG_6681.jpg",
   "anio": "2023",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/df3637e695e9.jpg",
@@ -3715,6 +3947,7 @@
   "id": "921b3aeb92be",
   "archivo": "IMG_6683.jpg",
   "anio": "2023",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/921b3aeb92be.jpg",
@@ -3731,6 +3964,7 @@
   "id": "5bbd9e3ff910",
   "archivo": "IMG_7330.jpg",
   "anio": "2023",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/5bbd9e3ff910.jpg",
@@ -3747,6 +3981,7 @@
   "id": "b33dd228e1ad",
   "archivo": "IMG_7369.jpg",
   "anio": "2023",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/b33dd228e1ad.jpg",
@@ -3763,6 +3998,7 @@
   "id": "e104896ba788",
   "archivo": "IMG_7370.jpg",
   "anio": "2023",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/e104896ba788.jpg",
@@ -3779,6 +4015,7 @@
   "id": "d23cd5c53f92",
   "archivo": "IMG_8866.jpg",
   "anio": "2023",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/d23cd5c53f92.jpg",
@@ -3795,6 +4032,7 @@
   "id": "e6493b877f91",
   "archivo": "IMG_1318.jpg",
   "anio": "2024",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/e6493b877f91.jpg",
@@ -3811,6 +4049,7 @@
   "id": "e6e0018ecd4c",
   "archivo": "IMG_2482.jpg",
   "anio": "2024",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/e6e0018ecd4c.jpg",
@@ -3827,6 +4066,7 @@
   "id": "219c0c1e1f65",
   "archivo": "IMG_3124.jpg",
   "anio": "2024",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/219c0c1e1f65.jpg",
@@ -3843,6 +4083,7 @@
   "id": "fff1ec63b699",
   "archivo": "IMG_3658.jpg",
   "anio": "2024",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/fff1ec63b699.jpg",
@@ -3859,6 +4100,7 @@
   "id": "5731b3054e28",
   "archivo": "IMG_4044.jpg",
   "anio": "2024",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/5731b3054e28.jpg",
@@ -3875,6 +4117,7 @@
   "id": "a00cdb0c713e",
   "archivo": "IMG_4245.jpg",
   "anio": "2024",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/a00cdb0c713e.jpg",
@@ -3891,6 +4134,7 @@
   "id": "eab1c88abd14",
   "archivo": "IMG_4325.jpg",
   "anio": "2024",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/eab1c88abd14.jpg",
@@ -3907,6 +4151,7 @@
   "id": "280d793b47e8",
   "archivo": "IMG_4328.jpg",
   "anio": "2024",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/280d793b47e8.jpg",
@@ -3923,6 +4168,7 @@
   "id": "39da399c86e3",
   "archivo": "IMG_4596.jpg",
   "anio": "2024",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/39da399c86e3.jpg",
@@ -3939,6 +4185,7 @@
   "id": "c39b0a767d57",
   "archivo": "IMG_7098.jpg",
   "anio": "2024",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/c39b0a767d57.jpg",
@@ -3955,6 +4202,7 @@
   "id": "1debedd0a92f",
   "archivo": "IMG_7168.jpg",
   "anio": "2024",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/1debedd0a92f.jpg",
@@ -3971,6 +4219,7 @@
   "id": "b2979b7162d3",
   "archivo": "IMG_1032.jpg",
   "anio": "2025",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/b2979b7162d3.jpg",
@@ -3987,6 +4236,7 @@
   "id": "5a1c5991e1a3",
   "archivo": "IMG_3121.jpg",
   "anio": "2025",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/5a1c5991e1a3.jpg",
@@ -4003,6 +4253,7 @@
   "id": "3447ab1bdde7",
   "archivo": "IMG_3146.jpg",
   "anio": "2025",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/3447ab1bdde7.jpg",
@@ -4019,6 +4270,7 @@
   "id": "0a4f9adf2a48",
   "archivo": "IMG_4300.jpg",
   "anio": "2025",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/0a4f9adf2a48.jpg",
@@ -4035,6 +4287,7 @@
   "id": "62b09a3eb274",
   "archivo": "IMG_4413.jpg",
   "anio": "2025",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/62b09a3eb274.jpg",
@@ -4051,6 +4304,7 @@
   "id": "228e37965aca",
   "archivo": "IMG_6150.jpg",
   "anio": "2025",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/228e37965aca.jpg",
@@ -4067,6 +4321,7 @@
   "id": "fa867b15616a",
   "archivo": "IMG_7179.jpg",
   "anio": "2025",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/fa867b15616a.jpg",
@@ -4083,6 +4338,7 @@
   "id": "fe5f557d6ec7",
   "archivo": "IMG_7183.jpg",
   "anio": "2025",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/fe5f557d6ec7.jpg",
@@ -4099,6 +4355,7 @@
   "id": "7a207328bd7c",
   "archivo": "IMG_7307.jpg",
   "anio": "2025",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/7a207328bd7c.jpg",
@@ -4115,6 +4372,7 @@
   "id": "9598055862bd",
   "archivo": "IMG_7757.jpg",
   "anio": "2025",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/9598055862bd.jpg",
@@ -4131,6 +4389,7 @@
   "id": "302c7587343f",
   "archivo": "IMG_7779.jpg",
   "anio": "2025",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/302c7587343f.jpg",
@@ -4147,6 +4406,7 @@
   "id": "b5f91ab3e758",
   "archivo": "IMG_7782.jpg",
   "anio": "2025",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/b5f91ab3e758.jpg",
@@ -4163,6 +4423,7 @@
   "id": "4ac933548bd2",
   "archivo": "IMG_7796.jpg",
   "anio": "2025",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/4ac933548bd2.jpg",
@@ -4179,6 +4440,7 @@
   "id": "68d3747b78cd",
   "archivo": "IMG_8972.jpg",
   "anio": "2025",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/68d3747b78cd.jpg",
@@ -4195,6 +4457,7 @@
   "id": "08e4102392de",
   "archivo": "IMG_7181.jpg",
   "anio": "2025",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/08e4102392de.jpg",
@@ -4211,6 +4474,7 @@
   "id": "6976273f4b3c",
   "archivo": "IMG_7757.jpg",
   "anio": "2025",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/6976273f4b3c.jpg",
@@ -4227,6 +4491,7 @@
   "id": "a09626c4dc3a",
   "archivo": "IMG_7779.jpg",
   "anio": "2025",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/a09626c4dc3a.jpg",
@@ -4243,6 +4508,7 @@
   "id": "8221110df924",
   "archivo": "IMG_7782.jpg",
   "anio": "2025",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/8221110df924.jpg",
@@ -4259,6 +4525,7 @@
   "id": "aaafbb0cefb8",
   "archivo": "IMG_7796.jpg",
   "anio": "2025",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/aaafbb0cefb8.jpg",
@@ -4275,6 +4542,7 @@
   "id": "8d6dda6b3cae",
   "archivo": "IMG_3181.jpg",
   "anio": "2026",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/8d6dda6b3cae.jpg",
@@ -4291,6 +4559,7 @@
   "id": "3e112875b981",
   "archivo": "IMG_3276.jpg",
   "anio": "2026",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/3e112875b981.jpg",
@@ -4307,6 +4576,7 @@
   "id": "9bc77ea83814",
   "archivo": "IMG_3449.jpg",
   "anio": "2026",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/9bc77ea83814.jpg",
@@ -4323,6 +4593,7 @@
   "id": "1456c486c491",
   "archivo": "IMG_4051.jpg",
   "anio": "2026",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/1456c486c491.jpg",
@@ -4339,6 +4610,7 @@
   "id": "0d13f1b4ed1f",
   "archivo": "IMG_4440.jpg",
   "anio": "2026",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/0d13f1b4ed1f.jpg",
@@ -4355,6 +4627,7 @@
   "id": "c5a19a1ff48c",
   "archivo": "IMG_6570.jpg",
   "anio": "2026",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/c5a19a1ff48c.jpg",
@@ -4371,6 +4644,7 @@
   "id": "9fd07b1c0399",
   "archivo": "IMG_6892.jpg",
   "anio": "2026",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/9fd07b1c0399.jpg",
@@ -4387,6 +4661,7 @@
   "id": "9dfe815c5ebb",
   "archivo": "IMG_7187.jpg",
   "anio": "2026",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/9dfe815c5ebb.jpg",
@@ -4403,6 +4678,7 @@
   "id": "460c34f26c79",
   "archivo": "IMG_7190.jpg",
   "anio": "2026",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/460c34f26c79.jpg",
@@ -4419,6 +4695,7 @@
   "id": "efc22e567e1a",
   "archivo": "IMG_7195.jpg",
   "anio": "2026",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/efc22e567e1a.jpg",
@@ -4435,6 +4712,7 @@
   "id": "45b98ffdb594",
   "archivo": "IMG_7196.jpg",
   "anio": "2026",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/45b98ffdb594.jpg",
@@ -4451,6 +4729,7 @@
   "id": "d3c5288092f5",
   "archivo": "IMG_7201.jpg",
   "anio": "2026",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/d3c5288092f5.jpg",
@@ -4467,6 +4746,7 @@
   "id": "2fc4823d824a",
   "archivo": "IMG_7205.jpg",
   "anio": "2026",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/2fc4823d824a.jpg",
@@ -4483,6 +4763,7 @@
   "id": "f82e31649cca",
   "archivo": "IMG_7213.jpg",
   "anio": "2026",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/f82e31649cca.jpg",
@@ -4499,6 +4780,7 @@
   "id": "fad5f9f9c6f8",
   "archivo": "IMG_7214.jpg",
   "anio": "2026",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/fad5f9f9c6f8.jpg",
@@ -4515,6 +4797,7 @@
   "id": "c68329a8ba39",
   "archivo": "IMG_7225.jpg",
   "anio": "2026",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/c68329a8ba39.jpg",
@@ -4531,6 +4814,7 @@
   "id": "8edee4d5db79",
   "archivo": "IMG_7230.jpg",
   "anio": "2026",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/8edee4d5db79.jpg",
@@ -4547,6 +4831,7 @@
   "id": "812836c48d76",
   "archivo": "IMG_7237.jpg",
   "anio": "2026",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/812836c48d76.jpg",
@@ -4563,6 +4848,7 @@
   "id": "59736774435c",
   "archivo": "IMG_7241.jpg",
   "anio": "2026",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/59736774435c.jpg",
@@ -4579,6 +4865,7 @@
   "id": "4ec3ac175577",
   "archivo": "IMG_7252.jpg",
   "anio": "2026",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/4ec3ac175577.jpg",
@@ -4595,6 +4882,7 @@
   "id": "7a50a8a60826",
   "archivo": "IMG_7259.jpg",
   "anio": "2026",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/7a50a8a60826.jpg",
@@ -4611,6 +4899,7 @@
   "id": "c108617ad9c8",
   "archivo": "IMG_7266.jpg",
   "anio": "2026",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/c108617ad9c8.jpg",
@@ -4627,6 +4916,7 @@
   "id": "78fe7f933f36",
   "archivo": "IMG_7269.jpg",
   "anio": "2026",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/78fe7f933f36.jpg",
@@ -4643,6 +4933,7 @@
   "id": "9993c9f5e6ac",
   "archivo": "IMG_7274.jpg",
   "anio": "2026",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/9993c9f5e6ac.jpg",
@@ -4659,6 +4950,7 @@
   "id": "4921ff31088f",
   "archivo": "IMG_7309.jpg",
   "anio": "2026",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/4921ff31088f.jpg",
@@ -4675,6 +4967,7 @@
   "id": "7fbe9fc39c91",
   "archivo": "IMG_7315.jpg",
   "anio": "2026",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/7fbe9fc39c91.jpg",
@@ -4691,6 +4984,7 @@
   "id": "4941913a1fd9",
   "archivo": "IMG_7318.jpg",
   "anio": "2026",
+  "tipo": "pintura",
   "home": false,
   "grande": {
    "src": "img/obras/grande/4941913a1fd9.jpg",
@@ -4707,6 +5001,7 @@
   "id": "6cde2eaad397",
   "archivo": "IMG_7333.jpg",
   "anio": "2026",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/6cde2eaad397.jpg",
@@ -4723,6 +5018,7 @@
   "id": "1cfe35a59557",
   "archivo": "IMG_7335.jpg",
   "anio": "2026",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/1cfe35a59557.jpg",
@@ -4739,6 +5035,7 @@
   "id": "29ecb0cd33f0",
   "archivo": "IMG_7336.jpg",
   "anio": "2026",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/29ecb0cd33f0.jpg",
@@ -4755,6 +5052,7 @@
   "id": "b0b6a4b2655f",
   "archivo": "IMG_7337.jpg",
   "anio": "2026",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/b0b6a4b2655f.jpg",
@@ -4771,6 +5069,7 @@
   "id": "ecfc1959a8c1",
   "archivo": "IMG_7338.jpg",
   "anio": "2026",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/ecfc1959a8c1.jpg",
@@ -4787,6 +5086,7 @@
   "id": "e681a7375d5a",
   "archivo": "IMG_7340.jpg",
   "anio": "2026",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/e681a7375d5a.jpg",
@@ -4803,6 +5103,7 @@
   "id": "01756a97a9cc",
   "archivo": "IMG_7341.jpg",
   "anio": "2026",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/01756a97a9cc.jpg",
@@ -4819,6 +5120,7 @@
   "id": "b433ecafa670",
   "archivo": "IMG_7342.jpg",
   "anio": "2026",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/b433ecafa670.jpg",
@@ -4835,6 +5137,7 @@
   "id": "8ca998d41244",
   "archivo": "IMG_7345.jpg",
   "anio": "2026",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/8ca998d41244.jpg",
@@ -4851,6 +5154,7 @@
   "id": "4bfea0148690",
   "archivo": "IMG_7346.jpg",
   "anio": "2026",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/4bfea0148690.jpg",
@@ -4867,6 +5171,7 @@
   "id": "8c63089280b8",
   "archivo": "IMG_7348.jpg",
   "anio": "2026",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/8c63089280b8.jpg",
@@ -4883,6 +5188,7 @@
   "id": "2bd6af3de8d2",
   "archivo": "IMG_7349.jpg",
   "anio": "2026",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/2bd6af3de8d2.jpg",
@@ -4899,6 +5205,7 @@
   "id": "450dfe680f2c",
   "archivo": "IMG_7350.jpg",
   "anio": "2026",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/450dfe680f2c.jpg",
@@ -4915,6 +5222,7 @@
   "id": "afc16d7595f5",
   "archivo": "IMG_7351.jpg",
   "anio": "2026",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/afc16d7595f5.jpg",
@@ -4931,6 +5239,7 @@
   "id": "6c10dafcbee8",
   "archivo": "IMG_7353.jpg",
   "anio": "2026",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/6c10dafcbee8.jpg",
@@ -4947,6 +5256,7 @@
   "id": "521420c19f60",
   "archivo": "IMG_7355.jpg",
   "anio": "2026",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/521420c19f60.jpg",
@@ -4963,6 +5273,7 @@
   "id": "9383b0cff46d",
   "archivo": "IMG_7356.jpg",
   "anio": "2026",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/9383b0cff46d.jpg",
@@ -4979,6 +5290,7 @@
   "id": "cc9d5390add9",
   "archivo": "IMG_7357.jpg",
   "anio": "2026",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/cc9d5390add9.jpg",
@@ -4995,6 +5307,7 @@
   "id": "35fa83aa6e2b",
   "archivo": "IMG_7358.jpg",
   "anio": "2026",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/35fa83aa6e2b.jpg",
@@ -5011,6 +5324,7 @@
   "id": "c85343a3541a",
   "archivo": "IMG_7359.jpg",
   "anio": "2026",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/c85343a3541a.jpg",
@@ -5027,6 +5341,7 @@
   "id": "225c9e0fd0e4",
   "archivo": "IMG_7360.jpg",
   "anio": "2026",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/225c9e0fd0e4.jpg",
@@ -5043,6 +5358,7 @@
   "id": "21b9df8475f0",
   "archivo": "IMG_7361.jpg",
   "anio": "2026",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/21b9df8475f0.jpg",
@@ -5059,6 +5375,7 @@
   "id": "78f845abab79",
   "archivo": "IMG_7362.jpg",
   "anio": "2026",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/78f845abab79.jpg",
@@ -5075,6 +5392,7 @@
   "id": "8e178d8dd389",
   "archivo": "IMG_7363.jpg",
   "anio": "2026",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/8e178d8dd389.jpg",
@@ -5091,6 +5409,7 @@
   "id": "4bf1db782851",
   "archivo": "IMG_7364.jpg",
   "anio": "2026",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/4bf1db782851.jpg",
@@ -5107,6 +5426,7 @@
   "id": "5f0a1f9e2318",
   "archivo": "IMG_7365.jpg",
   "anio": "2026",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/5f0a1f9e2318.jpg",
@@ -5123,6 +5443,7 @@
   "id": "eb799ca8ce51",
   "archivo": "IMG_7381.jpg",
   "anio": "2026",
+  "tipo": "dibujo",
   "home": false,
   "grande": {
    "src": "img/obras/grande/eb799ca8ce51.jpg",
